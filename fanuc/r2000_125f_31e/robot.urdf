@@ -2,7 +2,7 @@
 <!-- SPDX-License-Identifier: Apache-2.0 (see LICENSE)
      R-2000/125F-31E: modified from https://github.com/FANUC-CORPORATION/fanuc_description @ fb40c9803a82, fanuc_r2000_description/robot/r2000_125f_31e.urdf.xacro
      xacro expanded; collision and inertial removed; mesh paths made relative; joints outside the 6-axis chain fixed;
-     stray lights removed from DAE and missing normals filled in STL -->
+     where present, stray lights removed from DAE and missing normals filled in STL -->
 <robot name="r2000_125f_31e">
   <link name="base_link">
     <visual>

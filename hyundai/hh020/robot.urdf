@@ -2,7 +2,7 @@
 <!-- SPDX-License-Identifier: BSD-3-Clause (see LICENSE)
      HH020: modified from https://github.com/hyundai-robotics/hdr_description @ 8512ee3a110e, urdf/robots/hh020/hh020.urdf.xacro
      xacro expanded; collision and inertial removed; mesh paths made relative; joints outside the 6-axis chain fixed;
-     stray lights removed from DAE and missing normals filled in STL -->
+     where present, stray lights removed from DAE and missing normals filled in STL -->
 <robot name="hh020">
   <material name="ivory">
     <color rgba="1.0 0.945 0.773 1.0" />

@@ -2,7 +2,7 @@
 <!-- SPDX-License-Identifier: BSD-3-Clause (see LICENSE)
      HDF7-9: modified from https://github.com/hyundai-robotics/hdr_description @ 8512ee3a110e, urdf/robots/hdf7_9/hdf7_9.urdf.xacro
      xacro expanded; collision and inertial removed; mesh paths made relative; joints outside the 6-axis chain fixed;
-     stray lights removed from DAE and missing normals filled in STL -->
+     where present, stray lights removed from DAE and missing normals filled in STL -->
 <robot name="hdf7_9">
   <material name="white">
     <color rgba="1.0 1.0 1.0 1.0" />

@@ -2,7 +2,7 @@
 <!-- SPDX-License-Identifier: BSD-3-Clause (see LICENSE)
      GP12: modified from https://github.com/Yaskawa-Global/motoman_ros2_support_packages @ a77f186048bd, motoman_gp12_support/urdf/gp12.xacro
      xacro expanded; collision and inertial removed; mesh paths made relative; joints outside the 6-axis chain fixed;
-     stray lights removed from DAE and missing normals filled in STL -->
+     where present, stray lights removed from DAE and missing normals filled in STL -->
 <robot name="gp12">
   <link name="base_link">
     <visual>

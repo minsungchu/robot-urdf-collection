@@ -2,7 +2,7 @@
 <!-- SPDX-License-Identifier: Apache-2.0 (see LICENSE)
      M-20/35-18D (M-20iD/35): modified from https://github.com/FANUC-CORPORATION/fanuc_description @ fb40c9803a82, fanuc_m20_description/robot/m20_35_18d.urdf.xacro
      xacro expanded; collision and inertial removed; mesh paths made relative; joints outside the 6-axis chain fixed;
-     stray lights removed from DAE and missing normals filled in STL -->
+     where present, stray lights removed from DAE and missing normals filled in STL -->
 <robot name="m20_35_18d">
   <link name="base_link">
     <visual>

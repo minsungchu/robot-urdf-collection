@@ -2,7 +2,7 @@
 <!-- SPDX-License-Identifier: BSD-3-Clause (see LICENSE)
      R-2000iB/210F: modified from https://github.com/ros-industrial/fanuc @ d8f42bd73584, fanuc_r2000ib_support/urdf/r2000ib210f.xacro
      xacro expanded; collision and inertial removed; mesh paths made relative; joints outside the 6-axis chain fixed;
-     stray lights removed from DAE and missing normals filled in STL -->
+     where present, stray lights removed from DAE and missing normals filled in STL -->
 <robot name="r2000ib210f">
   <link name="base_link">
     <visual>

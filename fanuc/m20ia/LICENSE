@@ -1,5 +1,7 @@
 Source: https://github.com/ros-industrial/fanuc (commit d8f42bd73584b255df87098395512538882caea1)
 
+Authors of fanuc_m20ia_support (package.xml): G.A. vd. Hoorn (TU Delft Robotics Institute)
+
 Software License Agreement (BSD License)
 
 Copyright (c) 2012-2015, TU Delft Robotics Institute

@@ -2,7 +2,7 @@
 <!-- SPDX-License-Identifier: Apache-2.0 (see LICENSE)
      LR Mate/7-9D (LR Mate 200iD/7L): modified from https://github.com/FANUC-CORPORATION/fanuc_description @ fb40c9803a82, fanuc_lrmate_description/robot/lrmate200id7l.urdf.xacro
      xacro expanded; collision and inertial removed; mesh paths made relative; joints outside the 6-axis chain fixed;
-     stray lights removed from DAE and missing normals filled in STL -->
+     where present, stray lights removed from DAE and missing normals filled in STL -->
 <robot name="lrmate200id7l">
   <link name="base_link">
     <visual>

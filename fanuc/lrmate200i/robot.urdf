@@ -2,7 +2,7 @@
 <!-- SPDX-License-Identifier: BSD-3-Clause (see LICENSE)
      LR Mate 200i: modified from https://github.com/ros-industrial/fanuc @ d8f42bd73584, fanuc_lrmate200i_support/urdf/lrmate200i.xacro
      xacro expanded; collision and inertial removed; mesh paths made relative; joints outside the 6-axis chain fixed;
-     stray lights removed from DAE and missing normals filled in STL -->
+     where present, stray lights removed from DAE and missing normals filled in STL -->
 <robot name="lrmate200i">
   <link name="base_link">
     <visual>

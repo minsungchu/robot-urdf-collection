@@ -2,7 +2,7 @@
 <!-- SPDX-License-Identifier: BSD-3-Clause (see LICENSE)
      HA006B: modified from https://github.com/hyundai-robotics/hdr_description @ 8512ee3a110e, urdf/robots/ha006b/ha006b.urdf.xacro
      xacro expanded; collision and inertial removed; mesh paths made relative; joints outside the 6-axis chain fixed;
-     stray lights removed from DAE and missing normals filled in STL -->
+     where present, stray lights removed from DAE and missing normals filled in STL -->
 <robot name="ha006b">
   <material name="ivory">
     <color rgba="1.0 0.945 0.773 1.0" />

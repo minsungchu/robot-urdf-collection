@@ -2,7 +2,7 @@
 <!-- SPDX-License-Identifier: Apache-2.0 (see LICENSE)
      M-710/70-21C (M-710iC/70): modified from https://github.com/FANUC-CORPORATION/fanuc_description @ fb40c9803a82, fanuc_m710_description/robot/m710ic_70.urdf.xacro
      xacro expanded; collision and inertial removed; mesh paths made relative; joints outside the 6-axis chain fixed;
-     stray lights removed from DAE and missing normals filled in STL -->
+     where present, stray lights removed from DAE and missing normals filled in STL -->
 <robot name="m710ic_70">
   <link name="base_link">
     <visual>

@@ -131,7 +131,10 @@ def licence(src: Path, repo: str, pkg: Path) -> str:
     if repo == "fanuc_description":
         return ("Copyright (c) 2025-2026 FANUC America Corporation\nCopyright (c) 2025-2026 FANUC CORPORATION\n" + head
                 + (src / repo / "LICENSES/Apache-2.0.txt").read_text())
-    if repo in ("ros_fanuc", "hdr_description"):
+    if repo == "ros_fanuc":              # 저장소의 LICENSE 에는 TU Delft 만 있다. 패키지의 저작자도 남긴다
+        who = ", ".join(" ".join(e.text.split()) for e in ET.parse(pkg / "package.xml").getroot().findall("author"))
+        return f"{head}Authors of {pkg.name} (package.xml): {who}\n\n" + (src / repo / "LICENSE").read_text()
+    if repo == "hdr_description":
         return head + (src / repo / "LICENSE").read_text()
     # Yaskawa 저장소에는 LICENSE 파일이 없고 package.xml 이 패키지마다 따로 밝힌다. 저작자도 거기서 옮긴다
     x, lic = ET.parse(pkg / "package.xml").getroot(), spdx(repo, pkg)
@@ -161,7 +164,9 @@ def mesh(file: Path) -> bytes:
     """메시는 그대로 옮긴다. 화면을 망치는 두 가지만 고친다"""
     b = file.read_bytes()
     if file.suffix == ".dae":            # Blender 가 함께 내보낸 조명(밝기 1000)이 장면 전체를 하얗게 만든다
-        return re.sub(rb"\s*<instance_light [^>]*/>|\s*<library_lights>.*?</library_lights>", b"", b, flags=re.S)
+        out, n = re.subn(rb"\s*<instance_light [^>]*/>|\s*<library_lights>.*?</library_lights>", b"", b, flags=re.S)
+        # Apache-2.0 4(b): 고친 파일에는 고쳤다고 적는다
+        return re.sub(rb"(<\?xml[^>]*\?>)", rb"\1\n<!-- Modified by robot-urdf-collection: stray Blender light removed -->", out, count=1) if n else b
     n = struct.unpack_from("<I", b, 80)[0]
     assert len(b) == 84 + 50 * n, file
     out = bytearray(b)
@@ -195,6 +200,7 @@ def convert(src: Path, repo: str, brand: str, f: Path):
     out = ROOT / brand / mid
     (out / "meshes").mkdir(parents=True)
     taken: dict[str, Path] = {}
+    froze = []
     for el in list(robot):
         if el.tag in ("transmission", "gazebo", "ros2_control"):
             robot.remove(el)
@@ -202,6 +208,7 @@ def convert(src: Path, repo: str, brand: str, f: Path):
             el.remove(drop)
         if el.tag == "joint" and el.get("type") != "fixed" and el not in axes:   # 균형추·피스톤: 시뮬레이터는 6축만 움직인다
             el.set("type", "fixed")
+            froze.append(el.get("name"))
             for drop in [e for t in ("mimic", "limit", "axis", "dynamics") for e in el.findall(t)]:
                 el.remove(drop)
         if (mid, el.get("name")) in VELOCITY:
@@ -219,8 +226,13 @@ def convert(src: Path, repo: str, brand: str, f: Path):
             if taken.get(to, file) != file:          # 다른 폴더의 같은 이름
                 to = f"{file.parents[1].name}_{to}"
             assert taken.setdefault(to, file) == file, to
-            (out / "meshes" / to).write_bytes(mesh(file))
+            data = mesh(file)
+            (out / "meshes" / to).write_bytes(data)
+            if data != file.read_bytes():
+                print(f"메시 고침 {brand}/{mid}: {to}")
             m.set("filename", f"meshes/{to}")
+    if froze:
+        print(f"관절 고정 {brand}/{mid}: {' '.join(froze)}")
     robot.set("name", mid)
     (url, commit, _), lic = SOURCES[repo], spdx(repo, pkg)
     macro = "".join(p.read_text() for p in (pkg / "urdf").glob(f"{stem}_*macro.xacro")) if repo != "hdr_description" else ""
@@ -229,7 +241,7 @@ def convert(src: Path, repo: str, brand: str, f: Path):
     ET.indent(robot)
     (out / "robot.urdf").write_text(
         f'<?xml version="1.0"?>\n<!-- SPDX-License-Identifier: {lic} (see LICENSE)\n     {name}: modified from {url} @ {commit[:12]}, {rel}\n'
-        "     xacro expanded; collision and inertial removed; mesh paths made relative; joints outside the 6-axis chain fixed;\n     stray lights removed from DAE and missing normals filled in STL"
+        "     xacro expanded; collision and inertial removed; mesh paths made relative; joints outside the 6-axis chain fixed;\n     where present, stray lights removed from DAE and missing normals filled in STL"
         f'{"; j3 velocity set to 1.920 rad/s" if mid == "hs220" else ""} -->\n' + ET.tostring(robot, encoding="unicode") + "\n")
     r = reach(path)
     # 시뮬레이터마다 읽는 키: FANUC name·world_link·tool_link·j23_factor / YASKAWA·HYUNDAI model·urdf

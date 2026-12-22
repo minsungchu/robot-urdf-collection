@@ -44,8 +44,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1676,
-     "sha256": "5bd176ad151cbfca7124ec8a62707074f61526725eb17deaeb72ea36d3811d56"
+     "size": 1769,
+     "sha256": "007b2c4c41512915d3fadc9de07ebf78a5fef42e997e9e929ad37e7f9589edf9"
     },
     {
      "path": "meshes/base_link.stl",
@@ -89,12 +89,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4544,
-     "sha256": "76423467c0d35282ca7cba530985ad627455ba21d63d5c0499345d58ed549c91"
+     "size": 4559,
+     "sha256": "e6f545e101ccfd58059d6313c520bc250471fd1a7b1f65773eed60b480ff3c18"
     }
    ],
    "thumbnail": "thumbnails/fanuc-cr35ia.png",
-   "size": 2751285
+   "size": 2751393
   },
   {
    "brand": "fanuc",
@@ -139,8 +139,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1676,
-     "sha256": "5bd176ad151cbfca7124ec8a62707074f61526725eb17deaeb72ea36d3811d56"
+     "size": 1738,
+     "sha256": "3ec54a790ab0b760cd99e7a56ccf01edb408f7914c6d12a73aaba1ba1ee4b303"
     },
     {
      "path": "meshes/base_link.stl",
@@ -184,12 +184,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4616,
-     "sha256": "33d20b526aa1147dac921366a8a9a4a77ba1c3f319cfe33f5585192b13337ba6"
+     "size": 4631,
+     "sha256": "0c2211dcd0fefe4473a6bdbeafdbe98473d4efdfc5c30488c4052238b8a56197"
     }
    ],
    "thumbnail": "thumbnails/fanuc-cr7ia.png",
-   "size": 119154
+   "size": 119231
   },
   {
    "brand": "fanuc",
@@ -234,8 +234,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1676,
-     "sha256": "5bd176ad151cbfca7124ec8a62707074f61526725eb17deaeb72ea36d3811d56"
+     "size": 1738,
+     "sha256": "3ec54a790ab0b760cd99e7a56ccf01edb408f7914c6d12a73aaba1ba1ee4b303"
     },
     {
      "path": "meshes/base_link.stl",
@@ -279,12 +279,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4620,
-     "sha256": "61bdd44b9e5853c60d24c4b7af2c0e6b2ed22b1ed4f592966234ea2ec29ff41d"
+     "size": 4635,
+     "sha256": "0f93d42fe00b582a30d6605a6d0654c5d57b6545aed331acbcb488860ba477b6"
     }
    ],
    "thumbnail": "thumbnails/fanuc-cr7ial.png",
-   "size": 119161
+   "size": 119238
   },
   {
    "brand": "fanuc",
@@ -374,12 +374,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4011,
-     "sha256": "71994d9bb5c3d30b1eec5c180eef046db6d8d90112b7fe51ae12a1e686cccbf2"
+     "size": 4026,
+     "sha256": "86f5ddd2bf10e8c244f9d1e4e01fbe3e96f2cd697a6e9c56e9e8744471e540fc"
     }
    ],
    "thumbnail": "thumbnails/fanuc-cr_50f_16b.png",
-   "size": 14460975
+   "size": 14460990
   },
   {
    "brand": "fanuc",
@@ -469,12 +469,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4046,
-     "sha256": "a4b1bbe01aaf71edcbbc5048f2ca2e2b9450f77e77811ebb2c8f559609bb004b"
+     "size": 4061,
+     "sha256": "106488d1f7013636b73d6a799f4052314dac76eee7d8771b95b8c26c18605381"
     }
    ],
    "thumbnail": "thumbnails/fanuc-crx10ia.png",
-   "size": 5996594
+   "size": 5996609
   },
   {
    "brand": "fanuc",
@@ -564,12 +564,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4050,
-     "sha256": "058e549a107d3adc22d70a88815dcf7252090ec43c30c70dc624ae69f721090c"
+     "size": 4065,
+     "sha256": "def6d53bd788c88afee946bc148488f473206a2780c066566873b15d457b6171"
     }
    ],
    "thumbnail": "thumbnails/fanuc-crx10ia_l.png",
-   "size": 6630277
+   "size": 6630292
   },
   {
    "brand": "fanuc",
@@ -624,8 +624,8 @@
     },
     {
      "path": "meshes/j1.dae",
-     "size": 829634,
-     "sha256": "b1d372956e149492229dff8b16c9169d1af22e1f224237678a01112e4ead8522"
+     "size": 829706,
+     "sha256": "591ce370da862d99f1f4d575cffa30498790fe1f82129d3ec95f37901e9bafac"
     },
     {
      "path": "meshes/j2.dae",
@@ -659,12 +659,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 3996,
-     "sha256": "769f4e1d74bf32a13ab3aab4966b658b7fcbf6817d706820ab4107c686aa88bf"
+     "size": 4011,
+     "sha256": "2a27624204e23cb5bc8d2fd3ee9f6626b709bca0afb25cd702dfe2f72c23624e"
     }
    ],
    "thumbnail": "thumbnails/fanuc-crx10ia_lp.png",
-   "size": 8582465
+   "size": 8582552
   },
   {
    "brand": "fanuc",
@@ -754,12 +754,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4055,
-     "sha256": "5cb1f59232c949aa75b94f0e425820d155b5593f7c9450acd62cd0f0a9fb6d31"
+     "size": 4070,
+     "sha256": "201ef3fa7b74e2ca6b41e4e8b187c287dc17df55cbf5335e1312e3d11b2c191a"
     }
    ],
    "thumbnail": "thumbnails/fanuc-crx20ia_l.png",
-   "size": 7174499
+   "size": 7174514
   },
   {
    "brand": "fanuc",
@@ -849,12 +849,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4098,
-     "sha256": "2a1b8ca106b997bda603ad94da3720be9b02c6e0d13601fa02367277ad88ac8e"
+     "size": 4113,
+     "sha256": "b1abf7e6d0253034488784dabd553c7ac215259597232fbba63c533f034bf974"
     }
    ],
    "thumbnail": "thumbnails/fanuc-crx30ia.png",
-   "size": 6704707
+   "size": 6704722
   },
   {
    "brand": "fanuc",
@@ -944,12 +944,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 3985,
-     "sha256": "9d46ad170ada1874746f3d5f487e2493aad70bbb3a13c505aed164e966434d99"
+     "size": 4000,
+     "sha256": "5ff855c3e5b867df6855abcc94416be307e5da8c0bd3bfd1ed36cddf0de27351"
     }
    ],
    "thumbnail": "thumbnails/fanuc-crx3ia.png",
-   "size": 5037301
+   "size": 5037316
   },
   {
    "brand": "fanuc",
@@ -1039,12 +1039,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4046,
-     "sha256": "f81a36598552120e3736a4a54bced6ae4cf09baa3e9a67a519f908dbfa89165c"
+     "size": 4061,
+     "sha256": "6e5d38548dd57c3de629c5626bb923ba3e2e9169cac8e4016e7ca2d0f74be26d"
     }
    ],
    "thumbnail": "thumbnails/fanuc-crx5ia.png",
-   "size": 7238441
+   "size": 7238456
   },
   {
    "brand": "fanuc",
@@ -1134,12 +1134,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4004,
-     "sha256": "ff4a6fa88a14cf2b63ae81274fbdd89def1125f3da6add2e9a9cbbed0165ce61"
+     "size": 4019,
+     "sha256": "cfc08f77d4090d43969374f66e26cc52c6b6f9c43303fc0d3901369d46602767"
     }
    ],
    "thumbnail": "thumbnails/fanuc-er4ia.png",
-   "size": 7601332
+   "size": 7601347
   },
   {
    "brand": "fanuc",
@@ -1229,12 +1229,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4018,
-     "sha256": "1a710e81c73892a01eba935362685e6875d80430c60c33f826f00d136bfa8ebe"
+     "size": 4033,
+     "sha256": "8f872025a215f7597760da9acf0d1186621968c437381f7638ff144d841a9636"
     }
    ],
    "thumbnail": "thumbnails/fanuc-lrmate10_11a.png",
-   "size": 5307236
+   "size": 5307251
   },
   {
    "brand": "fanuc",
@@ -1324,12 +1324,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4021,
-     "sha256": "736d89f529c4dbce301338fb127d86b78f67e8025510b34d8cb7e46cdd39e44b"
+     "size": 4036,
+     "sha256": "383febe8438d6c6c8102de978d9faaba993dfcb2b7f58b4636c6369ccf4f6336"
     }
    ],
    "thumbnail": "thumbnails/fanuc-lrmate10_11afc.png",
-   "size": 5419774
+   "size": 5419789
   },
   {
    "brand": "fanuc",
@@ -1374,8 +1374,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1676,
-     "sha256": "5bd176ad151cbfca7124ec8a62707074f61526725eb17deaeb72ea36d3811d56"
+     "size": 1773,
+     "sha256": "536b16a463ebe02dee46e1dda29fd8140b5f3b391892b87678f8fbc261f9856b"
     },
     {
      "path": "meshes/base_link.stl",
@@ -1419,12 +1419,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4371,
-     "sha256": "afe6ba9a15ede68a755b8c019d0a33cca7aae455cf8956a3fbb3d56151540505"
+     "size": 4386,
+     "sha256": "b8767a1279b9a94d6a2a07b852c40e406a9c789fd3b4ef17b1d4fae9b409c11b"
     }
    ],
    "thumbnail": "thumbnails/fanuc-lrmate200i.png",
-   "size": 220825
+   "size": 220937
   },
   {
    "brand": "fanuc",
@@ -1469,8 +1469,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1676,
-     "sha256": "5bd176ad151cbfca7124ec8a62707074f61526725eb17deaeb72ea36d3811d56"
+     "size": 1774,
+     "sha256": "7d0db32b108848124105ddafae8b7a6741071b64f56e87d863350ef3aaefb361"
     },
     {
      "path": "meshes/base_link.stl",
@@ -1514,12 +1514,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4411,
-     "sha256": "819d7a79ffbea30907ff9b803da45c3b99a22aae514610828c67632ec9274a6c"
+     "size": 4426,
+     "sha256": "b19df097bbe393d5492eab905fce3a22ba2e325ea9ddbbdb0aef58ab6a8e6f16"
     }
    ],
    "thumbnail": "thumbnails/fanuc-lrmate200ib.png",
-   "size": 1268168
+   "size": 1268281
   },
   {
    "brand": "fanuc",
@@ -1564,8 +1564,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1676,
-     "sha256": "5bd176ad151cbfca7124ec8a62707074f61526725eb17deaeb72ea36d3811d56"
+     "size": 1774,
+     "sha256": "7d0db32b108848124105ddafae8b7a6741071b64f56e87d863350ef3aaefb361"
     },
     {
      "path": "meshes/base_link.stl",
@@ -1609,12 +1609,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4418,
-     "sha256": "c1db57fd2f1d8334a9ec93961adc657e30fd7ac0f60274b43484f4bd116d792f"
+     "size": 4433,
+     "sha256": "d8acbd7c0b2cadff49a19ae2c3c72ecfaf9f79a8ba2376316bbb84b019303d69"
     }
    ],
    "thumbnail": "thumbnails/fanuc-lrmate200ib3l.png",
-   "size": 1263180
+   "size": 1263293
   },
   {
    "brand": "fanuc",
@@ -1659,8 +1659,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1676,
-     "sha256": "5bd176ad151cbfca7124ec8a62707074f61526725eb17deaeb72ea36d3811d56"
+     "size": 1774,
+     "sha256": "4b1bec48cf8fa498cde15df5df7d879f3e89ac89a9b75b9db3884f0b609f8727"
     },
     {
      "path": "meshes/base_link.stl",
@@ -1704,12 +1704,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4457,
-     "sha256": "85a621f2004bbdb22f8304a7cf92ea0d452667e8a336e520481df17461e20f85"
+     "size": 4472,
+     "sha256": "6f8436e66d97e2e3bc8df3dcfe8fb85263f927d4a118026b9b62ff33c00867df"
     }
    ],
    "thumbnail": "thumbnails/fanuc-lrmate200ic.png",
-   "size": 1024714
+   "size": 1024827
   },
   {
    "brand": "fanuc",
@@ -1754,8 +1754,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1676,
-     "sha256": "5bd176ad151cbfca7124ec8a62707074f61526725eb17deaeb72ea36d3811d56"
+     "size": 1774,
+     "sha256": "4b1bec48cf8fa498cde15df5df7d879f3e89ac89a9b75b9db3884f0b609f8727"
     },
     {
      "path": "meshes/base_link.stl",
@@ -1799,12 +1799,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4464,
-     "sha256": "32d381b0ec4a54f4b7edd7a2c3a9c1e8085c2864f0a5c013ba06a2f5023b5975"
+     "size": 4479,
+     "sha256": "1781a861211e46cc38ffd368dbfc377be1317f09c2bbb21e6c68e4ab104008bb"
     }
    ],
    "thumbnail": "thumbnails/fanuc-lrmate200ic5l.png",
-   "size": 637426
+   "size": 637539
   },
   {
    "brand": "fanuc",
@@ -1894,12 +1894,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4016,
-     "sha256": "9e634a35c9082208b181b5bfe30cc8f5fc109244b0355dddfe5f731552947dc9"
+     "size": 4031,
+     "sha256": "2c3ff19aac3f49f45eec61d4eadbf0959df71872c2cec17a5f5eb2c82d8e5492"
     }
    ],
    "thumbnail": "thumbnails/fanuc-lrmate200id.png",
-   "size": 7039319
+   "size": 7039334
   },
   {
    "brand": "fanuc",
@@ -1989,12 +1989,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4024,
-     "sha256": "6f2956f50235e7197430d56dbe56246e3fffbbe0db55eaae88c98bf4ce2d0cca"
+     "size": 4039,
+     "sha256": "2df08b6a481f1a77905df48c8e1a78aab9d95fc219a8200f4c968976993b9647"
     }
    ],
    "thumbnail": "thumbnails/fanuc-lrmate200id4s.png",
-   "size": 7601364
+   "size": 7601379
   },
   {
    "brand": "fanuc",
@@ -2039,8 +2039,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1676,
-     "sha256": "5bd176ad151cbfca7124ec8a62707074f61526725eb17deaeb72ea36d3811d56"
+     "size": 1774,
+     "sha256": "3de5cf77d3b1e4b5df69e99c7cd396591b90d480cef3c5619d9a42c2fba9ff27"
     },
     {
      "path": "meshes/base_link.stl",
@@ -2084,12 +2084,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4665,
-     "sha256": "e29767e18f754076d76e78fac93405d27aecd41e75195b9d8ae60e5f35ba3be9"
+     "size": 4680,
+     "sha256": "10560235b0f7030257aae35da659c5c55e8ab598f31c4d799fd9ce92693a1920"
     }
    ],
    "thumbnail": "thumbnails/fanuc-lrmate200id4sc.png",
-   "size": 738929
+   "size": 739042
   },
   {
    "brand": "fanuc",
@@ -2179,12 +2179,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4034,
-     "sha256": "1775ce6cd5a1501a8d42dc8ea0d1d3748c484b8df16534f6b6957b5b75c0bcaf"
+     "size": 4049,
+     "sha256": "a4dd42992c194c23b0d182319ad83f10be8a01c9fe233af39c0a36f717f2922d"
     }
    ],
    "thumbnail": "thumbnails/fanuc-lrmate200id7c.png",
-   "size": 7015405
+   "size": 7015420
   },
   {
    "brand": "fanuc",
@@ -2274,12 +2274,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4021,
-     "sha256": "2631ba9bdd6e04aceae42ce7fdbd5250967d61d2a3d9d1d7e0cfd926278f1e16"
+     "size": 4036,
+     "sha256": "e574fac37e7ca16899bde445dbf0899aaef1fcf5a7f2c1a173fc9bce3dd06e12"
     }
    ],
    "thumbnail": "thumbnails/fanuc-lrmate200id7l.png",
-   "size": 6792274
+   "size": 6792289
   },
   {
    "brand": "fanuc",
@@ -2369,12 +2369,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4035,
-     "sha256": "1c5f2e9ab8e5b1a561d420657d60e06ce95ceaae87809873b259fcc7d1cf1459"
+     "size": 4050,
+     "sha256": "a21d4878e1517f54252f3a46c2cc1c5eb2689b49b90e52c9ad749eeaf229256f"
     }
    ],
    "thumbnail": "thumbnails/fanuc-lrmate200id7lc.png",
-   "size": 6764753
+   "size": 6764768
   },
   {
    "brand": "fanuc",
@@ -2464,12 +2464,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4031,
-     "sha256": "7ee169caceecc1db75a8cb00a1559872c75c8c762a892a63082cd0ca14dc67d1"
+     "size": 4046,
+     "sha256": "6ad969eeb6d5abe18ab2e71f82a2e5c1c3401d773d5f812a4887a07ebfbcadb7"
     }
    ],
    "thumbnail": "thumbnails/fanuc-lrmate200id7we.png",
-   "size": 7160191
+   "size": 7160206
   },
   {
    "brand": "fanuc",
@@ -2559,12 +2559,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4017,
-     "sha256": "5f9510a9687ab3e1f581ad25b1885b4ea01313f4dc54a2cc93e2efb76437630a"
+     "size": 4032,
+     "sha256": "7880a6c6b89b4cd472b4dae0c48697147ea6b3e55aed323ac118ae6ae3000977"
     }
    ],
    "thumbnail": "thumbnails/fanuc-lrmate25_19a.png",
-   "size": 14107240
+   "size": 14107255
   },
   {
    "brand": "fanuc",
@@ -2654,12 +2654,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4035,
-     "sha256": "dde9c76994192c3127fd24228a204314f4c414939d029bc3182b9c3f1d7c7915"
+     "size": 4050,
+     "sha256": "7cd5541c84b7ef01bca868e3d28f23a276f430967842db41977794d818652ff0"
     }
    ],
    "thumbnail": "thumbnails/fanuc-lrmate25_19afc.png",
-   "size": 14237518
+   "size": 14237533
   },
   {
    "brand": "fanuc",
@@ -2749,12 +2749,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4020,
-     "sha256": "e476987a01f2dc6840398cd89507514cad90df436ef1b46bbf9a0f8c8d3c678b"
+     "size": 4035,
+     "sha256": "8ac5a702cf470d6057093c7949edbcdd431067bab12e16d7dad4e523784ae558"
     }
    ],
    "thumbnail": "thumbnails/fanuc-lrmate35_14a.png",
-   "size": 12513883
+   "size": 12513898
   },
   {
    "brand": "fanuc",
@@ -2844,12 +2844,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4015,
-     "sha256": "19883006e0af6071e7cfab81857b590be8d4287410a4fefe1947030df0893030"
+     "size": 4030,
+     "sha256": "2c09feed86acb5456fd179f33d568e15d7942dbc82522e1777fac35f94521109"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m10_10_16d.png",
-   "size": 6086834
+   "size": 6086849
   },
   {
    "brand": "fanuc",
@@ -2939,12 +2939,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4014,
-     "sha256": "3dece4eb6f0b9854fa93dfd8d6db8b0f71265d80626e5a62903e7474ea59d2ff"
+     "size": 4029,
+     "sha256": "4ef777d28d63ce4b4ed3cbbae03cb8418aa9d80f89d02fc5e316b9e5f1d3e734"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m10_12_14d.png",
-   "size": 5716464
+   "size": 5716479
   },
   {
    "brand": "fanuc",
@@ -3034,12 +3034,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4013,
-     "sha256": "9d64c22574c26cbfd2a25ff9cd513e4357f032e1e3e4f2ac2f640213cec90d66"
+     "size": 4028,
+     "sha256": "9a3c603ab41857937c1ad3ad1d4147790866adc720f0265bbf9ccd10e8e08186"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m10_16_11d.png",
-   "size": 8679420
+   "size": 8679435
   },
   {
    "brand": "fanuc",
@@ -3084,8 +3084,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1676,
-     "sha256": "5bd176ad151cbfca7124ec8a62707074f61526725eb17deaeb72ea36d3811d56"
+     "size": 1768,
+     "sha256": "f9651725cf1d35d4d1fbcb17da69e4d98b0f1aa06333b6e427a107a8bac5c598"
     },
     {
      "path": "meshes/base_link.stl",
@@ -3129,12 +3129,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4348,
-     "sha256": "b7aa8cedc673fd6bc7ad8bdea8a67c8b6ee225889f149cb97fd4e52b86ff53ae"
+     "size": 4363,
+     "sha256": "5d5b22715a31ff856d5e7731d2f9c7e3bd5c30b7ba3cffb7d1c5bf63dc547da8"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m10ia.png",
-   "size": 353586
+   "size": 353693
   },
   {
    "brand": "fanuc",
@@ -3179,8 +3179,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1676,
-     "sha256": "5bd176ad151cbfca7124ec8a62707074f61526725eb17deaeb72ea36d3811d56"
+     "size": 1768,
+     "sha256": "f9651725cf1d35d4d1fbcb17da69e4d98b0f1aa06333b6e427a107a8bac5c598"
     },
     {
      "path": "meshes/base_link.stl",
@@ -3224,12 +3224,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4357,
-     "sha256": "71fded14b56e8263ce3e55a0862e86e7c5695c1abf1bb979c141bf497079d739"
+     "size": 4372,
+     "sha256": "7f654375bd1954d866d2b0963a645f32a8fb103a822afd8092c0be181dbc5571"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m10ia7l.png",
-   "size": 186500
+   "size": 186607
   },
   {
    "brand": "fanuc",
@@ -3319,12 +3319,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4012,
-     "sha256": "b7a1f8e7f0b65edae3689d98c1de00f1125621abc0ad890b5dc22e6f4097d1ec"
+     "size": 4027,
+     "sha256": "6784f3629f35cd1eb0a8815cd6a453a1a3c4773cff0df896cb7ca75e7d3d337e"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m10id_8l.png",
-   "size": 6602641
+   "size": 6602656
   },
   {
    "brand": "fanuc",
@@ -3369,8 +3369,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1676,
-     "sha256": "5bd176ad151cbfca7124ec8a62707074f61526725eb17deaeb72ea36d3811d56"
+     "size": 1768,
+     "sha256": "dfcb64125d895614258453623866cbec7d66d9797c696b085a1884d74ffc386b"
     },
     {
      "path": "meshes/base_link.stl",
@@ -3414,12 +3414,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4393,
-     "sha256": "c3d0b84e604102467a16e3256b626dd8f4394ba3edc1c607b5b3d83ee772738b"
+     "size": 4408,
+     "sha256": "0c8daf0d8a37eb104d1b06562eec7f5e68ab107c541cd6efe20c23f032f00e8c"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m16ib20.png",
-   "size": 325836
+   "size": 325943
   },
   {
    "brand": "fanuc",
@@ -3479,8 +3479,8 @@
     },
     {
      "path": "meshes/j2.dae",
-     "size": 1498923,
-     "sha256": "74a2dc7ef5d02921a25d1f961a2f87333e6e730ffe29608c5f84ad492961bc89"
+     "size": 1498995,
+     "sha256": "0a4b2ddb66a3d6cf99712e4dd5ca3bfd940f3bb6c1aad98163255c8a9144f453"
     },
     {
      "path": "meshes/j3.dae",
@@ -3509,12 +3509,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4014,
-     "sha256": "e6d6b6c03b7653d9e8808b27d490848265ea07c54a804bdbbb72214d74e76891"
+     "size": 4029,
+     "sha256": "f6bad42ee0c920a9c915f4eb2b94ec17c1ae3edfee5b00bad0e6bcfdb73d7b55"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m20_35_18d.png",
-   "size": 10242247
+   "size": 10242334
   },
   {
    "brand": "fanuc",
@@ -3559,8 +3559,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1676,
-     "sha256": "5bd176ad151cbfca7124ec8a62707074f61526725eb17deaeb72ea36d3811d56"
+     "size": 1768,
+     "sha256": "4e9a7685f9b624a77b13c1a49dfda54185e0715d941c1f10650569a1d88f0eb2"
     },
     {
      "path": "meshes/base_link.stl",
@@ -3604,12 +3604,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4464,
-     "sha256": "e3f8d59a1eba3b95909dfe4c1e1144df9ee89bf858defd222f1d74ce94e53667"
+     "size": 4479,
+     "sha256": "527b522a3d9bda420011078946e8a0ffed129ee27307698f9cb7bf14b0a90692"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m20ia.png",
-   "size": 608902
+   "size": 609009
   },
   {
    "brand": "fanuc",
@@ -3654,8 +3654,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1676,
-     "sha256": "5bd176ad151cbfca7124ec8a62707074f61526725eb17deaeb72ea36d3811d56"
+     "size": 1768,
+     "sha256": "4e9a7685f9b624a77b13c1a49dfda54185e0715d941c1f10650569a1d88f0eb2"
     },
     {
      "path": "meshes/base_link.stl",
@@ -3699,12 +3699,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4475,
-     "sha256": "457fc5fed6c4a7773d3a8c80780d673409438f5c259943cf7c6dd5af8ddea72d"
+     "size": 4490,
+     "sha256": "e655357a6f9fd79b9296ee8cefcc4598ba81f601c3d63225026beb736fdd7191"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m20ia10l.png",
-   "size": 205820
+   "size": 205927
   },
   {
    "brand": "fanuc",
@@ -3794,12 +3794,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4017,
-     "sha256": "92060d3352fd38002b7c17a08ee87bee367550085611ea7520475a3b441ca3f3"
+     "size": 4032,
+     "sha256": "97ec022938774b53111f382b8a121ea6c2c375d0a5a62ddd2a624b94182661ae"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m20id_12l.png",
-   "size": 9742011
+   "size": 9742026
   },
   {
    "brand": "fanuc",
@@ -3889,12 +3889,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4015,
-     "sha256": "2ef1e8b09630ff7f81f5b54b5bfbf14419baf7084702b93d9109e6a1e92a0081"
+     "size": 4030,
+     "sha256": "e9d5fb99979b18c0aa44ef8ec698e2daaa0bec36f67cee5c9132bc187ba5b22a"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m20id_25.png",
-   "size": 10182295
+   "size": 10182310
   },
   {
    "brand": "fanuc",
@@ -3939,8 +3939,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1676,
-     "sha256": "5bd176ad151cbfca7124ec8a62707074f61526725eb17deaeb72ea36d3811d56"
+     "size": 1769,
+     "sha256": "bf9b04c88510eb7a8203ea2ad8ebece7637ef3bc01810d6d79f4d0c3120f933e"
     },
     {
      "path": "meshes/base_link.stl",
@@ -3984,12 +3984,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4633,
-     "sha256": "642527251246a0b0a7948082d9a4af6dbf1de7f78cb62d1e0c4c7e8e88c12073"
+     "size": 4648,
+     "sha256": "ad63f3a19d50a66ebc2eab949fb2321cbfd2e03a00863df798699e44a3f53bb3"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m430ia2p.png",
-   "size": 421979
+   "size": 422087
   },
   {
    "brand": "fanuc",
@@ -4034,8 +4034,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1676,
-     "sha256": "5bd176ad151cbfca7124ec8a62707074f61526725eb17deaeb72ea36d3811d56"
+     "size": 1767,
+     "sha256": "1f98181d399d9468ff0162cac84d7740f31326517b969af9d731b2d49b9b667b"
     },
     {
      "path": "meshes/base_link.stl",
@@ -4079,12 +4079,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4382,
-     "sha256": "860fea90a40cdaaf617f1fa5aa98f1091739eff922399fbccbd2c9b1b945ce85"
+     "size": 4397,
+     "sha256": "a734b7baa726859bfc6718114090e4a7d1dc315d1ba48b3edda6ca2a026500e3"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m6ib.png",
-   "size": 100217
+   "size": 100323
   },
   {
    "brand": "fanuc",
@@ -4129,8 +4129,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1676,
-     "sha256": "5bd176ad151cbfca7124ec8a62707074f61526725eb17deaeb72ea36d3811d56"
+     "size": 1767,
+     "sha256": "1f98181d399d9468ff0162cac84d7740f31326517b969af9d731b2d49b9b667b"
     },
     {
      "path": "meshes/base_link.stl",
@@ -4174,12 +4174,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4390,
-     "sha256": "e6e40fbbfcd63d0f709f79b59af3900945a82e72668a8f8c3fc62e16fc401a6e"
+     "size": 4405,
+     "sha256": "ad9b6661b9066b051494c4a4f42be302715e039910e47b6b7c50a2495f34fda2"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m6ib6s.png",
-   "size": 116330
+   "size": 116436
   },
   {
    "brand": "fanuc",
@@ -4269,12 +4269,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4017,
-     "sha256": "08007cf915d124f86a62da7a44de41de22f00d2986f2d03911bf281e856b92ef"
+     "size": 4032,
+     "sha256": "764ce106ce7f7b38faf66b3af655e537463695f730298f12dd0aebeed80570b9"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m710ic_12l.png",
-   "size": 2903671
+   "size": 2903686
   },
   {
    "brand": "fanuc",
@@ -4364,12 +4364,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4018,
-     "sha256": "3a864ea3972bde595f1624c483f396b5e1514ffbbf8c45b6983ef921d4fa7767"
+     "size": 4033,
+     "sha256": "fde65aea1c8c81a9ac4d363d88269ee9203745cdde7e760edb74ea93cbc98aba"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m710ic_20l.png",
-   "size": 2370642
+   "size": 2370657
   },
   {
    "brand": "fanuc",
@@ -4459,12 +4459,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4017,
-     "sha256": "5eed77ec03e9e4ba4925b82ffcdb01d77a6a7d1b2d633bbd84a715f96c09d188"
+     "size": 4032,
+     "sha256": "bcd38475d058db0e753779eba84caeebb4ebe0ecfde0b6bafdc20e95bb704900"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m710ic_20m.png",
-   "size": 2542045
+   "size": 2542060
   },
   {
    "brand": "fanuc",
@@ -4554,12 +4554,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4002,
-     "sha256": "b801b872dd5b74f91d91a24cae85fff81956401194f6828223f53d0c820adef8"
+     "size": 4017,
+     "sha256": "3bc4a711238ed8f098b71251f4ae07249cdd39e5873a3eba9c10ac5ee1e611b5"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m710ic_45m.png",
-   "size": 3491203
+   "size": 3491218
   },
   {
    "brand": "fanuc",
@@ -4649,12 +4649,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4000,
-     "sha256": "b12ab9ba5e3a93e64b71b807576f188c8c7c99fc314df70459763db0729ec927"
+     "size": 4015,
+     "sha256": "087a48fc84c98154db824da18f6909fbe99a50d4e44ec99026bd71776d9110c1"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m710ic_50.png",
-   "size": 3128379
+   "size": 3128394
   },
   {
    "brand": "fanuc",
@@ -4744,12 +4744,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4007,
-     "sha256": "7ef174530b278dc9e13befdf34bf0dd09417344ac7cff1b705441781d074eec4"
+     "size": 4022,
+     "sha256": "7337b5eac5a3641b97d0fd20e0ce59efad9269a198237c5bc6c298de64fa5d44"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m710ic_50e.png",
-   "size": 4595203
+   "size": 4595218
   },
   {
    "brand": "fanuc",
@@ -4839,12 +4839,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4002,
-     "sha256": "31cb15acae7b4e404befb411918b455b50981d4af8bd905d747579689052f225"
+     "size": 4017,
+     "sha256": "b0eb3605661b72a368408ce8d57a8e67db6e615486ce9becd96b829c4ba97e5e"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m710ic_50s.png",
-   "size": 2598259
+   "size": 2598274
   },
   {
    "brand": "fanuc",
@@ -4934,12 +4934,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4021,
-     "sha256": "3212f67c19d0862be541c7306db7559a989bac0861509194d5216b0bafc476f6"
+     "size": 4036,
+     "sha256": "7b63628b67b93c3ce569bda459cb03c874645c143fd6c32cc23b12ac843f29b3"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m710ic_70.png",
-   "size": 3103763
+   "size": 3103778
   },
   {
    "brand": "fanuc",
@@ -5029,12 +5029,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4023,
-     "sha256": "b26fa6c61c19becbe0a14064fac6e2a24a5260485e2d6403578b02941080c423"
+     "size": 4038,
+     "sha256": "aa0a182385d4edcfac076bc6a5e1d86ee79a12162d88722a1c1d2bce16f1d3a4"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m710id_50m.png",
-   "size": 5698905
+   "size": 5698920
   },
   {
    "brand": "fanuc",
@@ -5124,12 +5124,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4020,
-     "sha256": "3d0c12bff7273e3677c62288d3d70244fdeb1f637ca95e14813b471dc8ec452d"
+     "size": 4035,
+     "sha256": "a899b83d54aca997697795538042373540be178ecb0bb7638a9ea6eaf4bc4251"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m710id_70.png",
-   "size": 7766670
+   "size": 7766685
   },
   {
    "brand": "fanuc",
@@ -5219,12 +5219,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4017,
-     "sha256": "b4cd6722b81baa92e460e5437958c92e413f9c669c5b0d451986e6fe41a726ed"
+     "size": 4032,
+     "sha256": "1ac38eb4e1fbd2ebc7518ebf3952ac44f060a632904d2937421d860485b8eeb0"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m800_60_20b.png",
-   "size": 5576045
+   "size": 5576060
   },
   {
    "brand": "fanuc",
@@ -5314,12 +5314,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4017,
-     "sha256": "3b707e52dc227a63050ce6f62505bc06f7dd2e759f8f8fdb47f467982a75f343"
+     "size": 4032,
+     "sha256": "1d8042f58df74e09d631e605e75c17ae80ab68eafdd6a2a4f4999cf3f2f9a89f"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m810_190_20b.png",
-   "size": 9902068
+   "size": 9902083
   },
   {
    "brand": "fanuc",
@@ -5409,12 +5409,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4022,
-     "sha256": "a2c94314dac4a4771ad67f81f51475e205b0d37ba4cc9d1436cef6eb4cd491f6"
+     "size": 4037,
+     "sha256": "80ab72869a8b52286354139720c86ba2011b66ebaaed9e9c3d469b5fcf1dfb46"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m810_270_27b.png",
-   "size": 10024778
+   "size": 10024793
   },
   {
    "brand": "fanuc",
@@ -5459,8 +5459,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1676,
-     "sha256": "5bd176ad151cbfca7124ec8a62707074f61526725eb17deaeb72ea36d3811d56"
+     "size": 1769,
+     "sha256": "5a0f8655f5cc9191a3fada476aafb0b4180faba673892cb6f303ee73464709b5"
     },
     {
      "path": "meshes/base_link.stl",
@@ -5514,12 +5514,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 5330,
-     "sha256": "e6f25e0b3232ba35d592b227008e38e6daa33311d678684825aa9955cab021ee"
+     "size": 5345,
+     "sha256": "af3665e07a7ab7410101a317de9108e39f0da228690a919afecab8ac5e2359e3"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m900ia260l.png",
-   "size": 182048
+   "size": 182156
   },
   {
    "brand": "fanuc",
@@ -5564,8 +5564,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1676,
-     "sha256": "5bd176ad151cbfca7124ec8a62707074f61526725eb17deaeb72ea36d3811d56"
+     "size": 1769,
+     "sha256": "1770104f675302bdacc8a7965fbed36e7525a88f83e7098870722af57912f605"
     },
     {
      "path": "meshes/balancer.stl",
@@ -5629,12 +5629,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 7059,
-     "sha256": "b10804a1d96e974f20ae42347b1f59b8bdc42dbf47672d73a68c1d223f092d3a"
+     "size": 7074,
+     "sha256": "d8c0d6be0c7231d9939caba3452a4af5eea5638104d5e4d7036daf3a503e662e"
     }
    ],
    "thumbnail": "thumbnails/fanuc-m900ib700.png",
-   "size": 197443
+   "size": 197551
   },
   {
    "brand": "fanuc",
@@ -5724,12 +5724,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4017,
-     "sha256": "2aabcc18103550c45ab6b8e8cc16f56ff09d04af391a713ada3684c4304c44a6"
+     "size": 4032,
+     "sha256": "2c59b2b38a149306ce820bee3325bd595bae88fcf35824b14b150418e94c37fa"
     }
    ],
    "thumbnail": "thumbnails/fanuc-p350ia_45_lh.png",
-   "size": 2408295
+   "size": 2408310
   },
   {
    "brand": "fanuc",
@@ -5819,12 +5819,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4019,
-     "sha256": "0b95c5fe4478ad4b8f41de7c92b97279000ae6ec77a6358a11f150791dc66eb5"
+     "size": 4034,
+     "sha256": "4dc9b50be4956ded445ab161decb43bbf9c25821afb1f78dc749d1a87c29335d"
     }
    ],
    "thumbnail": "thumbnails/fanuc-p350ia_45_rh.png",
-   "size": 2408298
+   "size": 2408313
   },
   {
    "brand": "fanuc",
@@ -5914,12 +5914,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4034,
-     "sha256": "3c5927b8fab220bc3f0b7441e93429f693d107ca6ed5d3a2f2e1ddbe703e3021"
+     "size": 4049,
+     "sha256": "8b753e571a300b13e678d5264fb27bceea5d021f9debc92bb60745830dd7df96"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r1000ia_100f.png",
-   "size": 7003103
+   "size": 7003118
   },
   {
    "brand": "fanuc",
@@ -6009,12 +6009,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4034,
-     "sha256": "a8b2f2108e408b48ee5f7e4c15a4db80fa7dc2c5ec29ac460f725b17485d2eb4"
+     "size": 4049,
+     "sha256": "fef47a820ff7e5355892719f208a045b686210fcc4a43899d86a385207442689"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r1000ia_130f.png",
-   "size": 6460649
+   "size": 6460664
   },
   {
    "brand": "fanuc",
@@ -6104,12 +6104,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4027,
-     "sha256": "6e87f29cd847519624fe188d71dca6e019bb34310088ecb05f6fa521cd02e8a6"
+     "size": 4042,
+     "sha256": "c800297233951f7e043abe2fdc9cb322c7b68b1879e59f0ef91dacc572841574"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r1000ia_80f.png",
-   "size": 7003092
+   "size": 7003107
   },
   {
    "brand": "fanuc",
@@ -6199,12 +6199,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4023,
-     "sha256": "3d9e8134998cfc9384012de5e121031e93b0500f0eba8ef91bfddc3ddbb88e1a"
+     "size": 4038,
+     "sha256": "5ff4e1fb55af8d1af7e96183d7d280e3d3181b4d8aebadca199492e949e05987"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r2000_120r_39e.png",
-   "size": 14336207
+   "size": 14336222
   },
   {
    "brand": "fanuc",
@@ -6294,12 +6294,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4024,
-     "sha256": "c57424a19355cf3488721f47c1163e40cae6c7e38ab91c127074bdf4b0de4c83"
+     "size": 4039,
+     "sha256": "6d79d0851a0fec827fd4bca312d4df6c3a5acf7e2b3cc38f0165bc250e2c7de1"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r2000_125f_31e.png",
-   "size": 4611122
+   "size": 4611137
   },
   {
    "brand": "fanuc",
@@ -6389,12 +6389,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4026,
-     "sha256": "f7b5cf18a3bbca933c4138c81711e420e7b162ea0ee917785da70f6678ab8755"
+     "size": 4041,
+     "sha256": "14d6f479516a956263f7e9bf86ba2ea69d41850ee40ee0684ba60090e8a02ac5"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r2000_180f_27e.png",
-   "size": 4633189
+   "size": 4633204
   },
   {
    "brand": "fanuc",
@@ -6484,12 +6484,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4028,
-     "sha256": "8832d4e325903751b63e9596c8884be4b1572741ba5f22907fbe79f536729224"
+     "size": 4043,
+     "sha256": "9f1b18ffb99d5607ffce7c0480658d01d87b232bfb42728412afa704af2cd9ed"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r2000_210f_31e.png",
-   "size": 10946057
+   "size": 10946072
   },
   {
    "brand": "fanuc",
@@ -6579,12 +6579,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4023,
-     "sha256": "338a0ddab2faa5264685ddd4dc1d6dc20b26debd7ef9c5fa355eecc0fc55141b"
+     "size": 4038,
+     "sha256": "0ef1df06f40e8a97b7f3a452027c827e786a7d814b55b3f3cb1b11e0ed9bc35d"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r2000_210r_31e.png",
-   "size": 14540358
+   "size": 14540373
   },
   {
    "brand": "fanuc",
@@ -6674,12 +6674,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4026,
-     "sha256": "d64e6b751b675f94bc18ea493a3a8622cc029d0af88757778d8d100d5c418175"
+     "size": 4041,
+     "sha256": "4583e887ef69329be99084cebc7ae8b3420cb90aa762dc6efe533b3a6d456408"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r2000_225f_27e.png",
-   "size": 4633189
+   "size": 4633204
   },
   {
    "brand": "fanuc",
@@ -6769,12 +6769,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4025,
-     "sha256": "e025e34a8696588fcf395a9cbf40c23b903688dfddf692c4b72bd73c37e9ba34"
+     "size": 4040,
+     "sha256": "22d7855502cee7568d0959de1374199dbefd2e294da9d779c1d88ee2b6ec23da"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r2000_270r_31e.png",
-   "size": 18354222
+   "size": 18354237
   },
   {
    "brand": "fanuc",
@@ -6864,12 +6864,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4028,
-     "sha256": "1a92d745a90108d0350624c5858a3612d2912e7105d12ea8305a7a636122aaba"
+     "size": 4043,
+     "sha256": "b424ba23f4a4eb98cdda71183133c2e19cecd70987e02d2f94b0717fd470a28f"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r2000_300f_27e.png",
-   "size": 14571019
+   "size": 14571034
   },
   {
    "brand": "fanuc",
@@ -6914,8 +6914,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1676,
-     "sha256": "5bd176ad151cbfca7124ec8a62707074f61526725eb17deaeb72ea36d3811d56"
+     "size": 1758,
+     "sha256": "9526b8d32dc22751114bfc73554fc7ac95ec4d39fa4775fed9518ac20111f99c"
     },
     {
      "path": "meshes/base_link.stl",
@@ -6959,12 +6959,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4610,
-     "sha256": "3c41b89f2c1fd35d6dc3ee7d8db1d3bbc3d0f8a80b9d3f8cda022f38a167aa89"
+     "size": 4625,
+     "sha256": "a933538eeb4d6be07a23f18b48dabc5d069e70f087acdb50d8fc2b2d26ace236"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r2000ib210f.png",
-   "size": 125463
+   "size": 125560
   },
   {
    "brand": "fanuc",
@@ -7054,12 +7054,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4000,
-     "sha256": "5f26203e52fa0026e1f0a1c488218fe329a848e5b3ab7d16d0b866a3682f3d52"
+     "size": 4015,
+     "sha256": "5b47d396f1cec799f847e643daab002b40cf2d79c1c2c7251e592bc190bed2c7"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r2000ic_100p.png",
-   "size": 6054597
+   "size": 6054612
   },
   {
    "brand": "fanuc",
@@ -7149,12 +7149,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4021,
-     "sha256": "bbf59b43f5d7fd3852e09d721660c92ef16d8047120fbe913cb2f202fbaf8d27"
+     "size": 4036,
+     "sha256": "be04cf01bf8bf914d9daf8be8bf50cb03639fcf61c388f17f11a91a26f7b4fa9"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r2000ic_100ph.png",
-   "size": 6078752
+   "size": 6078767
   },
   {
    "brand": "fanuc",
@@ -7244,12 +7244,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4036,
-     "sha256": "5b1de56bc0bff446da9c187bf46529ddac8a84d7affff55b7dc63405d07f8f9a"
+     "size": 4051,
+     "sha256": "19425e27742fa79b0448b3f29757fc840f65f8b6ab92b4f0c80872bb9f0c0fb1"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r2000ic_125l.png",
-   "size": 5568937
+   "size": 5568952
   },
   {
    "brand": "fanuc",
@@ -7339,12 +7339,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4036,
-     "sha256": "6964f96d59df2f0c35ddb7f2a9eeeb0cbd72da614ef786b1e94cb8c2a164ae2e"
+     "size": 4051,
+     "sha256": "1e066666c0baae933967bd86704309be1096f274d5d2698392a2cfb86dd1357d"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r2000ic_165f.png",
-   "size": 5555102
+   "size": 5555117
   },
   {
    "brand": "fanuc",
@@ -7434,12 +7434,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4017,
-     "sha256": "a80e1375a8622c5c8cfe4347a4dd4225d0a04339ced264a2526b50004109c2ee"
+     "size": 4032,
+     "sha256": "1374cd91b5b19bfb5a89175b99ef7d7fbe71970c9a2f4c936b6123eb393d8911"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r2000ic_165r.png",
-   "size": 5904981
+   "size": 5904996
   },
   {
    "brand": "fanuc",
@@ -7529,12 +7529,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4032,
-     "sha256": "355287c3193ef3091c2a059c2f513ebdd32c890b9b8d22f1af3fc4736224e288"
+     "size": 4047,
+     "sha256": "bfb0cc9cc3aa622cb0102fbb8bb24143523689d89158ee1c7ebfa2f44f507c82"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r2000ic_190s.png",
-   "size": 7463945
+   "size": 7463960
   },
   {
    "brand": "fanuc",
@@ -7624,12 +7624,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4021,
-     "sha256": "e092eed4f1c9048e8b55fce983c849d03b99f0d32d258dac76ba043821dbc4c1"
+     "size": 4036,
+     "sha256": "335764c7e17d344a8efc0bbc66c957884f9ae12e656fe6c00ab9fc93ab5f6c53"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r2000ic_190u.png",
-   "size": 6543100
+   "size": 6543115
   },
   {
    "brand": "fanuc",
@@ -7719,12 +7719,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4038,
-     "sha256": "5791529c627784a7770a7fc26ec3749a96e25e611cac80f72d80c75ed3f794cb"
+     "size": 4053,
+     "sha256": "f44df4875a23cd4b2e02e75789d5473e2a12bb122497fb144c284d61cefa841e"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r2000ic_210f.png",
-   "size": 5555104
+   "size": 5555119
   },
   {
    "brand": "fanuc",
@@ -7814,12 +7814,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4039,
-     "sha256": "f90c813ebc983293de61e4aec32462baf7c87a738530756a86d3832f932d1397"
+     "size": 4054,
+     "sha256": "c2bd2c615b6271f348623c655eeb2c4b1cc6b077d355bbc42859213b3826c7be"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r2000ic_210l.png",
-   "size": 6630209
+   "size": 6630224
   },
   {
    "brand": "fanuc",
@@ -7909,12 +7909,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4019,
-     "sha256": "f84d73fd63b933ebfdfc705cb250eb8de07244aeff7b49a2cc2ee0f6b9925c79"
+     "size": 4034,
+     "sha256": "d2a550fc5b3c65f6ceab407d37b98b532c0f1f5569577495dd6561f9cad323f4"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r2000ic_210r.png",
-   "size": 5904983
+   "size": 5904998
   },
   {
    "brand": "fanuc",
@@ -8004,12 +8004,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4049,
-     "sha256": "23edece6392b90fc8f5b85cfe60ad69d0d5d623340fa36ab9f315c7bb0bae6ad"
+     "size": 4064,
+     "sha256": "5230ce41f1faf9290b28bcd47427e413c5bdfb8caf34f7b30a7019df731d4d0b"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r2000ic_210we.png",
-   "size": 6262672
+   "size": 6262687
   },
   {
    "brand": "fanuc",
@@ -8099,12 +8099,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4038,
-     "sha256": "45d98de7794d9e1658651c864676d135df9221621314684b2d29c37ec87054e3"
+     "size": 4053,
+     "sha256": "7657773a414b3197e6cc9dbb13a21a1b2e1fb87774a88242fe80bba113eb6a4b"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r2000ic_220u.png",
-   "size": 5092731
+   "size": 5092746
   },
   {
    "brand": "fanuc",
@@ -8194,12 +8194,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4040,
-     "sha256": "ca4876b347ca2c0012b9c28a58b9ba2bc646bf3022803ed67987ff19ecee974e"
+     "size": 4055,
+     "sha256": "68d98a8730f876877cd8d8611701f65d2869dd541b4d7d027829c1c70d4378cb"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r2000ic_240f.png",
-   "size": 5555106
+   "size": 5555121
   },
   {
    "brand": "fanuc",
@@ -8289,12 +8289,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4039,
-     "sha256": "5af05cea4c785b43613ad28653a4fd26afa18e90e20d21329f3453213d72bc50"
+     "size": 4054,
+     "sha256": "d4abf0c0bf7abc20ae97ac1742aac0278bf793c364ae634c7ec056f3ab5541f0"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r2000ic_270f.png",
-   "size": 6648917
+   "size": 6648932
   },
   {
    "brand": "fanuc",
@@ -8384,12 +8384,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4020,
-     "sha256": "8250b08e92129a88951b3aaa9bcfc9c254670bc823c99cc240a55452c7b17cac"
+     "size": 4035,
+     "sha256": "112701c12fd6591e2750946aa5a0f34efd2a935e05df6e0505606ceb501b50cc"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r2000ic_270r.png",
-   "size": 7181010
+   "size": 7181025
   },
   {
    "brand": "fanuc",
@@ -8479,12 +8479,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4052,
-     "sha256": "eec7807836014a534ff721c35412323defd52cb8605481dc547b8b58635d0897"
+     "size": 4067,
+     "sha256": "821e8a4415eb5617af68b980bcf932e9092864174f794e8bf6070ce79e6ee033"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r2000id_100fh.png",
-   "size": 6422898
+   "size": 6422913
   },
   {
    "brand": "fanuc",
@@ -8574,12 +8574,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4053,
-     "sha256": "bbf59e11325f1de88f086b70f7230690673b7aac6ed7215688cea810840ba6fb"
+     "size": 4068,
+     "sha256": "d06051ceb4f7c5190332a42cbcefac2d2e1e7e2ebca15e75c60d62e82a63ed8e"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r2000id_165fh.png",
-   "size": 6422899
+   "size": 6422914
   },
   {
    "brand": "fanuc",
@@ -8669,12 +8669,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4053,
-     "sha256": "8f3de7cf96d2e8cce2bff323884bb7c9fc639dc2202f74438c08170ee2b7756d"
+     "size": 4068,
+     "sha256": "e78669a10a039f1202da4b535207a4f29f0e342036173bb03735543b0d150c76"
     }
    ],
    "thumbnail": "thumbnails/fanuc-r2000id_210fh.png",
-   "size": 6422899
+   "size": 6422914
   },
   {
    "brand": "hyundai",
@@ -8774,12 +8774,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 5037,
-     "sha256": "8b140e5da265063a71373da9e61fd271ea30dfbde0b3868a22d794d9483159b3"
+     "size": 5052,
+     "sha256": "37f7631074ccf8166c8a1ee0610392dc613998025879a8b8fed2818b6aa5b0fa"
     }
    ],
    "thumbnail": "thumbnails/hyundai-ha006b.png",
-   "size": 1747704
+   "size": 1747719
   },
   {
    "brand": "hyundai",
@@ -8869,12 +8869,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4162,
-     "sha256": "0373dae55dbe4aabbad4c195a73fe446f1506afa02a5fa99e19bf7f066dc006d"
+     "size": 4177,
+     "sha256": "9ecb6c2228efe982bf6a076246de826dfe8c6d05d451e29ccc16545995e6a8ac"
     }
    ],
    "thumbnail": "thumbnails/hyundai-hdf7_9.png",
-   "size": 2131611
+   "size": 2131626
   },
   {
    "brand": "hyundai",
@@ -8964,12 +8964,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4253,
-     "sha256": "f571f84ad0946c78c55438cae04b5e3ef063dea9323e4a99f1f54c88e9a75f1d"
+     "size": 4268,
+     "sha256": "6365ef151bdee262f71d43d60a744ce5f8161d86a4ca6a65e8bffeea638402d1"
     }
    ],
    "thumbnail": "thumbnails/hyundai-hdf8_8.png",
-   "size": 1907102
+   "size": 1907117
   },
   {
    "brand": "hyundai",
@@ -9074,12 +9074,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 5718,
-     "sha256": "9844adfdb1704ea69204afd6d0c695c0cec90c34e1efbe0290d3963d4864e2f6"
+     "size": 5733,
+     "sha256": "9339fb2ef07a49d01cab80060f7e2bb44cb0be58191e29c7b007691828874d57"
     }
    ],
    "thumbnail": "thumbnails/hyundai-hdr10l_19.png",
-   "size": 8800628
+   "size": 8800643
   },
   {
    "brand": "hyundai",
@@ -9184,12 +9184,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 5556,
-     "sha256": "a9b1d0bbf32a594dfa3316372f5b6613ac2e798fd6e888f6b31955c7e584477d"
+     "size": 5571,
+     "sha256": "6432fb69c9f5bd7dd19f03e4c522b84ccc0a501e6ecccceb9d0d174d33a37414"
     }
    ],
    "thumbnail": "thumbnails/hyundai-hdr20_17.png",
-   "size": 2742913
+   "size": 2742928
   },
   {
    "brand": "hyundai",
@@ -9294,12 +9294,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 5511,
-     "sha256": "ce07bbb424de01e08e942dbc874705c4f4a2fa60f4551998c427c31859c0facd"
+     "size": 5526,
+     "sha256": "073eefaf165f07537dda7d5a245c240d1fbf877af4c31dad83920b50c0c8c41c"
     }
    ],
    "thumbnail": "thumbnails/hyundai-hdr35_20.png",
-   "size": 2061318
+   "size": 2061333
   },
   {
    "brand": "hyundai",
@@ -9399,12 +9399,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 6804,
-     "sha256": "52d32c25ce58ef4d5e9e8aad6fd3c7ae1b27f8fc65dcec0b6b4a81d2b85ae4d2"
+     "size": 6819,
+     "sha256": "bf59d51c24084fc166bc9352b803a7f2c6650f18bc1cd34d0bffe06b13af5567"
     }
    ],
    "thumbnail": "thumbnails/hyundai-hdr50_22.png",
-   "size": 2168177
+   "size": 2168192
   },
   {
    "brand": "hyundai",
@@ -9509,12 +9509,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 5523,
-     "sha256": "22d3bb22337145cda20d067d6a1ec83aa250ccec2558b40bbc3d5727bbad2459"
+     "size": 5538,
+     "sha256": "73f1154c14bb02dc7e2f7277516a758b2c209c102f9840d2e6ae61b53992eee7"
     }
    ],
    "thumbnail": "thumbnails/hyundai-hh020.png",
-   "size": 5991721
+   "size": 5991736
   },
   {
    "brand": "hyundai",
@@ -9614,12 +9614,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 6807,
-     "sha256": "e9595b809be8448f2e12b9ec13afb13ef142823125256c41e6fd06eb676ca6e9"
+     "size": 6822,
+     "sha256": "7eee1e32651f0e1c8e9931d37a0a86f65556ba8d949e256fa57b7317d6b6f0f2"
     }
    ],
    "thumbnail": "thumbnails/hyundai-hs220.png",
-   "size": 1460303
+   "size": 1460318
   },
   {
    "brand": "yaskawa",
@@ -9709,12 +9709,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4797,
-     "sha256": "b7b01a178f8bd29281e515ea3dac995001c8cfcd777d241cc5cbd971de05f64c"
+     "size": 4812,
+     "sha256": "5eb44dcd11fb85e1409940d2fae71bde977ae4612f66c0f66dee61ca0ccc4c91"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-ar2010.png",
-   "size": 1715655
+   "size": 1715670
   },
   {
    "brand": "yaskawa",
@@ -9804,12 +9804,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4345,
-     "sha256": "74d2f2686030904f96fc5a5575f94dff9ea816dcdf06da8ff78b90201c19961d"
+     "size": 4360,
+     "sha256": "44c93c362a281c2c4feff3991ec111f0f4ca0344645a3a309f40c3c0afe1df56"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-es165.png",
-   "size": 2403031
+   "size": 2403046
   },
   {
    "brand": "yaskawa",
@@ -9899,12 +9899,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4357,
-     "sha256": "6804a59f80347a679f324600a34f24224cbe834940f6060123ff6ee4125d2f0d"
+     "size": 4372,
+     "sha256": "cb9d2313dd4decd03c439b440dfe9766ea9151fa728496a787a59b41f64bace2"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-es200_120.png",
-   "size": 2530401
+   "size": 2530416
   },
   {
    "brand": "yaskawa",
@@ -9994,12 +9994,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4674,
-     "sha256": "4d39c15fd27d53ac6c08efee8b1d6778e4cb4d716389eff6c6c1f5f1bd3666eb"
+     "size": 4689,
+     "sha256": "bdd6cbcb8e594608eb8e1132c211ac626a2e80ef3949b7731f13ade693d9b374"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp110.png",
-   "size": 2760177
+   "size": 2760192
   },
   {
    "brand": "yaskawa",
@@ -10089,12 +10089,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4662,
-     "sha256": "df3017647ed36d91d47830ba78566e70ab9722cee0d96acc1fc6717577c6d65f"
+     "size": 4677,
+     "sha256": "f616995614feee06152d08c841c640ffe8710ff27e20a9123d69271115266c9d"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp12.png",
-   "size": 4007550
+   "size": 4007565
   },
   {
    "brand": "yaskawa",
@@ -10184,12 +10184,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4681,
-     "sha256": "3b58843f5e1bb2d9b8613eb0ddbfc55120cf816e6762fe15e48bbb4272e388b7"
+     "size": 4696,
+     "sha256": "97e0e9ed78f1c12d7ce98269a9a5f216fbd6f90bb0a2daad01ed2a538b116bf8"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp165r.png",
-   "size": 2544517
+   "size": 2544532
   },
   {
    "brand": "yaskawa",
@@ -10279,12 +10279,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4727,
-     "sha256": "2bf7d947f46ad1354fc728089d1a3ef360ae12429813d08e45560f82e2f74429"
+     "size": 4742,
+     "sha256": "ebf8e7bc5c552520bf1d4b58dc317c3433e9016779eec2eb27f338c4312c3db1"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp165r_equipped.png",
-   "size": 2544568
+   "size": 2544583
   },
   {
    "brand": "yaskawa",
@@ -10374,12 +10374,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 5095,
-     "sha256": "a0f4c7e52eb6a7e164d6f9bd4005684411f37d6dca322537d6d4bf9576b27f9f"
+     "size": 5110,
+     "sha256": "659f5d233a1b25a87dee5e81b8e79c8f3465122b50376221920de9e1c77da5af"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp180.png",
-   "size": 3786662
+   "size": 3786677
   },
   {
    "brand": "yaskawa",
@@ -10469,12 +10469,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4685,
-     "sha256": "fa0b46348bb7b073da0e8bb2d9a4b49ccddefdb4004d8eb77a0862bae102fda1"
+     "size": 4700,
+     "sha256": "02b051967ac05f0a0cea2da1ce21ef914f8dc3e4f8fa2b099a0e682fbe53a6eb"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp180_120.png",
-   "size": 4240964
+   "size": 4240979
   },
   {
    "brand": "yaskawa",
@@ -10564,12 +10564,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4695,
-     "sha256": "14c979e3058d1448605d75be721d01e6f3d9604df7f5b30b77abf713dbe9ba69"
+     "size": 4710,
+     "sha256": "66a0345ab5e5c10bbae0ac9f503e1948858188c991162aac6799396b77e54dd6"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp200r.png",
-   "size": 2786088
+   "size": 2786103
   },
   {
    "brand": "yaskawa",
@@ -10659,12 +10659,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4617,
-     "sha256": "a417179eb50e4c9476487050b8d6209434a7730984d570f08d1f995c7f1f818b"
+     "size": 4632,
+     "sha256": "a60b2e44ae7718ad8d53a21d9e773bba97ae41e48e38b5e52c42bf306909d4bd"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp20hl.png",
-   "size": 3185284
+   "size": 3185299
   },
   {
    "brand": "yaskawa",
@@ -10754,12 +10754,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4622,
-     "sha256": "3fc08959db4381767093442d2bd6c743c4ae086cd3a28782ddf87732d74a40bd"
+     "size": 4637,
+     "sha256": "4dba988f497deff82927c20cfb3b3ea24b9f2d1d87ba5235aa36d8fbaa346275"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp215.png",
-   "size": 928805
+   "size": 928820
   },
   {
    "brand": "yaskawa",
@@ -10859,12 +10859,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 5589,
-     "sha256": "8eb069f9ca4af28e829f9ffb27975c64affa09247e39accfde6052c06ac347de"
+     "size": 5604,
+     "sha256": "978c40535724e089af90858c7224a490e7dde4319e6fa950b137be78f096f17d"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp225.png",
-   "size": 2614068
+   "size": 2614083
   },
   {
    "brand": "yaskawa",
@@ -10954,12 +10954,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4656,
-     "sha256": "1888bd9a67aa437e9b3904e3a19cb6ac4ab5df6de2459e99582aa98790ac47e5"
+     "size": 4671,
+     "sha256": "4a4649bf73dcad272db153fd63dd4c0a5db3552fc9fa8d511cfcb0c4dfca2109"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp25.png",
-   "size": 3445061
+   "size": 3445076
   },
   {
    "brand": "yaskawa",
@@ -11049,12 +11049,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4622,
-     "sha256": "2cecc203328ef110ec078f8f4fc1f2133f565f5628f2fd29856753756055b2e8"
+     "size": 4637,
+     "sha256": "787fa82e53965d96a4ddcc0881c30b7fa15811f834bd45409a184437b8bad606"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp250.png",
-   "size": 1206051
+   "size": 1206066
   },
   {
    "brand": "yaskawa",
@@ -11144,12 +11144,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4661,
-     "sha256": "ae2492c79e116833b7718773a8dee94626f647ad2182eedea37731b42403414a"
+     "size": 4676,
+     "sha256": "761331439d30473827d7a62c6555ed091a7b94f55df6948b10148e0357a5a93c"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp25_12.png",
-   "size": 3246118
+   "size": 3246133
   },
   {
    "brand": "yaskawa",
@@ -11239,12 +11239,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4663,
-     "sha256": "cbfb42b1ab4eb79fac8d62fb971bb34a4ca54e50a3e56081516b46d6736812bc"
+     "size": 4678,
+     "sha256": "189c19c20313b68ebe51e663ae013eddfe3f748b63123ddf02a7a3bed54386f0"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp25_20.png",
-   "size": 2847752
+   "size": 2847767
   },
   {
    "brand": "yaskawa",
@@ -11334,12 +11334,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4611,
-     "sha256": "78b6ec0010eb77d7c56684b2f54166673059ab15e1121b52be5c68597ec775f8"
+     "size": 4626,
+     "sha256": "94c231e4fd9edfd62106951f67f4c35ca87c0dcd12f8d33a0a8682f6b7ad0b58"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp35l.png",
-   "size": 2463721
+   "size": 2463736
   },
   {
    "brand": "yaskawa",
@@ -11429,12 +11429,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4601,
-     "sha256": "9ad50490cf890c3c3ecf43dd071dff9d119f3b82cc847a8e3f84c939fa6ae731"
+     "size": 4616,
+     "sha256": "2178641827129875de64769a76d6e7f19004b8f22eb61ce4dd568062f89cec88"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp4.png",
-   "size": 2707959
+   "size": 2707974
   },
   {
    "brand": "yaskawa",
@@ -11524,12 +11524,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4645,
-     "sha256": "a490bb67bac867f170d92cf5fe03d29d90ce54cf0f7427780383523d73ff2004"
+     "size": 4660,
+     "sha256": "bc190310812310a03045882703ba7126bf549d91dacd15ce257b0765176f2080"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp50.png",
-   "size": 3500525
+   "size": 3500540
   },
   {
    "brand": "yaskawa",
@@ -11619,12 +11619,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4657,
-     "sha256": "83c622cccfd54e49ecb5ee947ff01a6c87cb48a1d604152d2c5b32245576337e"
+     "size": 4672,
+     "sha256": "b8e29cb03fe3058767195d0a3b48a0b623ee2ceb6622f827540b973a90a5d5df"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp7.png",
-   "size": 3845103
+   "size": 3845118
   },
   {
    "brand": "yaskawa",
@@ -11714,12 +11714,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4614,
-     "sha256": "e86a230613c5a735adf5f6735b873c0b964b2cd3f10c5e5f65763cdc6f23ae35"
+     "size": 4629,
+     "sha256": "b8e133f3ca4ef9ed77288d0a29d90457d76cd12905cc0ef2e54809d1f8bf694e"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp70l.png",
-   "size": 2749905
+   "size": 2749920
   },
   {
    "brand": "yaskawa",
@@ -11809,12 +11809,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4656,
-     "sha256": "303b663c460c7c2fb8c24421b6b935718fec6f0c3f81491f54168b927be80f92"
+     "size": 4671,
+     "sha256": "ad05edfa526ae1a79c77c97e2532104894031c5adafd753189d7c8fefd8fe8fd"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp8.png",
-   "size": 3632202
+   "size": 3632217
   },
   {
    "brand": "yaskawa",
@@ -11904,12 +11904,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4663,
-     "sha256": "e3adc52070147b3524b2d5e737cd86f807c169a0b8029fed1c058117795b5928"
+     "size": 4678,
+     "sha256": "d5a3c6d613e46b1414432d2c251eb47b849a1a7fbc2508ad27badc77ad6bf2e9"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp88.png",
-   "size": 6519810
+   "size": 6519825
   },
   {
    "brand": "yaskawa",
@@ -11999,12 +11999,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4655,
-     "sha256": "c020b34bf5a58047b1d607eb2ae740aed028f23f2aedf9e90a87e5f2efe5befd"
+     "size": 4670,
+     "sha256": "eb99e2a703f5a4bbf1f7dd18e175e740ab7aafa3df18be9038edf95fa5f59e58"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp8l.png",
-   "size": 3173795
+   "size": 3173810
   },
   {
    "brand": "yaskawa",
@@ -12094,12 +12094,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4669,
-     "sha256": "8b88b6fe81e6ac8341de8e2524da27477102a0eb557967027e8d153d893916fc"
+     "size": 4684,
+     "sha256": "05c1e81fc4258b1637ec9f1ea4e5c8d04f8d37582f17753b338647a12b959f89"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-hc10.png",
-   "size": 2868408
+   "size": 2868423
   },
   {
    "brand": "yaskawa",
@@ -12189,12 +12189,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4675,
-     "sha256": "daa27cc5d2c683e8165207f7861ac1662a016d764ce1d7fe6b48e95b7227c5f8"
+     "size": 4690,
+     "sha256": "da84ddb9c80acbd2934c6b731f663c75c830f155fa4a7ba8220db16ae91bf763"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-hc10dt.png",
-   "size": 3186149
+   "size": 3186164
   },
   {
    "brand": "yaskawa",
@@ -12284,12 +12284,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4670,
-     "sha256": "c5254e5635ed4d0773871de409f8fd5214f2fba1ae35bb5840bda47e0d211f1c"
+     "size": 4685,
+     "sha256": "4e7d8eb260618d628c8b974ddeb07d9ebcbd42620330c1332567b7b3d21e5c07"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-hc10dt_b10.png",
-   "size": 2069278
+   "size": 2069293
   },
   {
    "brand": "yaskawa",
@@ -12379,12 +12379,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4678,
-     "sha256": "1758a855dac43597e11cc71b807ff84dda18772c7c75a92f54955023429e9618"
+     "size": 4693,
+     "sha256": "25e240fe7b71ac948a841c9bfef2cdb3882b390b8ccbca57784b3fd631fede0d"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-hc10dtp_b00.png",
-   "size": 2049083
+   "size": 2049098
   },
   {
    "brand": "yaskawa",
@@ -12474,12 +12474,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4342,
-     "sha256": "45f47ef46fbd18e1b15b0a0a7e4ca9968d560bfdf47760e2eae7ed51f3489b09"
+     "size": 4357,
+     "sha256": "9d08011c500e034db74ed18ad33e28bdf22e3e15b0bc8d2b6df45ed260fbe9ef"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-hc20dt.png",
-   "size": 2869912
+   "size": 2869927
   },
   {
    "brand": "yaskawa",
@@ -12569,12 +12569,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4347,
-     "sha256": "994f6c738b50d1632c485613f517243015cca977a0d2226b7076521c16a0269e"
+     "size": 4362,
+     "sha256": "f742ddb65a08cb314a0a82358804b42332ca8be214c9bfdefcabe98674b9c953"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-hc20dtp.png",
-   "size": 2817874
+   "size": 2817889
   },
   {
    "brand": "yaskawa",
@@ -12664,12 +12664,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4453,
-     "sha256": "94825283dfee3e960a4f009dc26e24e870e2c7373e3b6055c02efa80f8979226"
+     "size": 4468,
+     "sha256": "2b3900dfdbc5f715ac6e7d6fbb91ad733fddc900866cc291eab8ef22a3eb65af"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-hc30pl.png",
-   "size": 2817978
+   "size": 2817993
   },
   {
    "brand": "yaskawa",
@@ -12759,12 +12759,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4665,
-     "sha256": "c7301ed03304c33990bb3663eb9ace249afbd8177e3379b870b86d7b15ef97dc"
+     "size": 4680,
+     "sha256": "c52f0be620124b3b1343558118d9ee25bdb4ae23390d637c39f429c5cf3e9647"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-ma2010.png",
-   "size": 1316470
+   "size": 1316485
   },
   {
    "brand": "yaskawa",
@@ -12854,12 +12854,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4674,
-     "sha256": "d5a5c61471c0691d65d1fcf3f87d816407363eec18418b6da7202283d8853896"
+     "size": 4689,
+     "sha256": "20ad330f5a5c72ba94afa310f8b0677acd9744c93f831c2975085fe484579b96"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-mh110.png",
-   "size": 2760179
+   "size": 2760194
   },
   {
    "brand": "yaskawa",
@@ -12949,12 +12949,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4656,
-     "sha256": "6cc6f0a52c7f03442b0ef423b5809ac203f319af01acc5b8e28b9017d463473b"
+     "size": 4671,
+     "sha256": "5ae1b329ea0a3b495d8f61dd32e8dda691f3537d47f077c018fcf66bddb85872"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-mh12.png",
-   "size": 4226161
+   "size": 4226176
   },
   {
    "brand": "yaskawa",
@@ -13044,12 +13044,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4622,
-     "sha256": "6767c91c6e22dd103e244dd5e76ba3a0a02889cd7f9f56a4e654555895b6b605"
+     "size": 4637,
+     "sha256": "55268dfa9dce10c54b67eae3ac1d880c2c1d094fe929f12bca42930e4ce00e6c"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-mh5.png",
-   "size": 1793463
+   "size": 1793478
   },
   {
    "brand": "yaskawa",
@@ -13139,12 +13139,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4663,
-     "sha256": "0f224bb21fb4293b9f3133c3436569d76df41db2898bcbd3c22f21a9b70439ce"
+     "size": 4678,
+     "sha256": "7acf3c1463c3ac58acb2c68e2de8d6e4e2757f39da97d1b33729410e9253d942"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-mh50.png",
-   "size": 2847364
+   "size": 2847379
   },
   {
    "brand": "yaskawa",
@@ -13234,12 +13234,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4619,
-     "sha256": "488f4411f7c722ed938b06d426800f817e042c49feee755efe8ec1b58a6e8be5"
+     "size": 4634,
+     "sha256": "b75c56a28affdeecf8bfad4572604a5eb09c516102424bc6451e6a62a99d849e"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-mh5l.png",
-   "size": 2498012
+   "size": 2498027
   },
   {
    "brand": "yaskawa",
@@ -13329,12 +13329,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4685,
-     "sha256": "f2cb4d918ed85fd3c295551bbed186230c134dc0635961300ec6acacddb19753"
+     "size": 4700,
+     "sha256": "c82c0f257e3ca060754242e3a99c63cb3eaf2940958216a35070320938bc781d"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-motomini.png",
-   "size": 952885
+   "size": 952900
   },
   {
    "brand": "yaskawa",
@@ -13424,12 +13424,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4615,
-     "sha256": "dbcd24e1bfe16d894cbbe711a3cac86f48516946d74833565a961502208364b8"
+     "size": 4630,
+     "sha256": "3a4cf971d8cce4ba2e71bfb03c5d08185ff0c08e766be80a2c481b9acb51e75f"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-mpx1950.png",
-   "size": 2583348
+   "size": 2583363
   },
   {
    "brand": "yaskawa",
@@ -13519,12 +13519,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4962,
-     "sha256": "72c6da2637c0da70abd933bc76cc571343e3a2e533c2f895bff6ef67f0741201"
+     "size": 4977,
+     "sha256": "8e776fae14d89341b910af940512aeb017074751deaa73f7fc4acc02035b623f"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-ms210.png",
-   "size": 2637663
+   "size": 2637678
   },
   {
    "brand": "yaskawa",
@@ -13614,12 +13614,12 @@
     },
     {
      "path": "robot.urdf",
-     "size": 4657,
-     "sha256": "e3c62ae98fe209d0e19b90052f27d26310aeb06d2e872970f46214f18c398bb5"
+     "size": 4672,
+     "sha256": "1894f4dd6ae778275b30320ebe7639cbc65bc5f01f5fb7ac6cbe26b05216ffda"
     }
    ],
    "thumbnail": "thumbnails/yaskawa-up50n_35.png",
-   "size": 422811
+   "size": 422826
   }
  ]
 }

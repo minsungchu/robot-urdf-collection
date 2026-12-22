@@ -2,7 +2,7 @@
 <!-- SPDX-License-Identifier: BSD-3-Clause (see LICENSE)
      MH110: modified from https://github.com/Yaskawa-Global/motoman_ros2_support_packages @ a77f186048bd, motoman_mh110_support/urdf/mh110.xacro
      xacro expanded; collision and inertial removed; mesh paths made relative; joints outside the 6-axis chain fixed;
-     stray lights removed from DAE and missing normals filled in STL -->
+     where present, stray lights removed from DAE and missing normals filled in STL -->
 <robot name="mh110">
   <link name="base_link">
     <visual>

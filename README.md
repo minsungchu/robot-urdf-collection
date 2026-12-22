@@ -14,33 +14,58 @@ FANUC · YASKAWA · HD HYUNDAI ROBOTICS 의 **6축 산업용 로봇 142종**을 
 catalog.json       전체 목록: 이름, 도달 거리, 관절 한계[deg]·속도[deg/s], 파일별 크기와 SHA-256
 ```
 
+## 쓰는 법
+
+- **일반 URDF 도구**(three.js `urdf-loader` 등): 모델 폴더를 통째로 받아 `robot.urdf` 를 엽니다. `package://` 경로가 없어 ROS 가 필요 없습니다.
+- **Robot Simulator**: 모델 폴더를 프로필 안 로봇의 `robots/` 에 넣고 다시 실행하면 기종 목록에 나옵니다.
+
+  ```text
+  ~/.robot-simulator/profiles/<프로필>/<로봇>/robots/<모델 ID>/
+  ```
+- 충돌 형상과 관성은 없습니다. 동역학 시뮬레이션에는 원본 저장소를 쓰십시오.
+
 ## 라이선스
 
-**모델마다 원본의 라이선스를 그대로 따릅니다.** 해당 폴더의 `LICENSE` 가 우선합니다. 저장소 최상위 `LICENSE`(Apache-2.0)는
-이 저장소에서 새로 만든 것(`tools/`, `robot.json`, `catalog.json`, 문서)과 Apache-2.0 원본에서 온 모델에 적용됩니다.
+이 저장소에는 **Apache-2.0 과 BSD-3-Clause 가 섞여 있습니다.** 모델마다 원본의 라이선스를 그대로 따르고, 정확한 조건은 **그 모델 폴더의 `LICENSE`** 에 있습니다.
 
-| 원본 | 모델 | 라이선스 | 저작권자 |
-|---|---|---|---|
-| [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | FANUC 71종 | Apache-2.0 | FANUC America Corporation, FANUC CORPORATION |
-| [ros-industrial/fanuc](https://github.com/ros-industrial/fanuc) | FANUC 20종(공식에 없는 옛 기종) | BSD-3-Clause | TU Delft Robotics Institute |
-| [Yaskawa-Global/motoman_ros2_support_packages](https://github.com/Yaskawa-Global/motoman_ros2_support_packages) | YASKAWA 39종 | BSD-3-Clause | Yaskawa 와 각 패키지 저작자 |
-| 같은 저장소의 `motoman_es_support`, `motoman_mh12_support` | YASKAWA 3종(ES165RD II, ES200RD II-120, MH12) | Apache-2.0 | Yaskawa 와 각 패키지 저작자 |
-| [hyundai-robotics/hdr_description](https://github.com/hyundai-robotics/hdr_description) | HYUNDAI 9종 | BSD-3-Clause | HD HYUNDAI ROBOTICS |
+| 대상 | 라이선스 | 원본의 저작권자 |
+|---|---|---|
+| FANUC 71종 — [FANUC-CORPORATION/fanuc_description](https://github.com/FANUC-CORPORATION/fanuc_description) | Apache-2.0 | FANUC America Corporation, FANUC CORPORATION |
+| FANUC 20종(위 저장소에 없는 기종) — [ros-industrial/fanuc](https://github.com/ros-industrial/fanuc) | BSD-3-Clause | TU Delft Robotics Institute (CR-7iA · CR-7iA/L 은 Dave Niewinski, R-2000iB/210F 는 Ademola Oridate 작성) |
+| YASKAWA 39종 — [Yaskawa-Global/motoman_ros2_support_packages](https://github.com/Yaskawa-Global/motoman_ros2_support_packages) | BSD-3-Clause | 원본에 저작권 문구 없음 ※ |
+| YASKAWA 3종(ES165RD II, ES200RD II-120, MH12) — 같은 저장소 | Apache-2.0 | 원본에 저작권 문구 없음 ※ |
+| HYUNDAI 9종 — [hyundai-robotics/hdr_description](https://github.com/hyundai-robotics/hdr_description) | BSD-3-Clause | HD HYUNDAI ROBOTICS |
+| 이 저장소에서 만든 것: `tools/`, `robot.json`, `catalog.json`, 문서 | Apache-2.0 | 이 저장소의 저작자 |
 
-두 라이선스 모두 상업적 사용, 수정, 재배포가 됩니다. 다시 배포할 때는 모델 폴더의 `LICENSE` 를 함께 두고, 제조사 이름을 보증이나 홍보에 쓰지 마십시오.
-제조사 이름과 제품명은 각 회사의 상표이며, 기종을 가리키는 데만 씁니다. 썸네일은 해당 모델의 라이선스를 따릅니다.
+※ Yaskawa 저장소에는 LICENSE 파일과 저작권 문구가 없습니다. 라이선스는 패키지마다 `package.xml` 에 적힌 것을, 저작자는 같은 파일의 author·maintainer 를 옮겼습니다.
+
+라이선스 전문: [`LICENSE`](LICENSE)(Apache-2.0), [`LICENSE-BSD-3-Clause`](LICENSE-BSD-3-Clause). 썸네일은 해당 모델의 라이선스를 따릅니다.
+
+**할 수 있는 것** — 두 라이선스 모두 상업적 사용, 수정, 재배포가 됩니다.
+
+**지켜야 할 것**
+
+- 다시 배포할 때(프로그램에 넣어 배포할 때도) 모델 폴더의 `LICENSE` 를 함께 둡니다.
+- Apache-2.0 모델을 고쳐서 배포하면 고친 파일에 고쳤다고 적습니다.
+- 저작권자의 이름을 보증이나 홍보에 쓰지 않습니다. 제조사 이름과 제품명은 각 회사의 상표이며 여기서는 기종을 가리키는 데만 씁니다.
+- 보증은 없습니다. 이 저장소는 제조사와 관계가 없는 비공식 모음입니다.
+
+*License: a mix of Apache-2.0 (74 models, tools and metadata) and BSD-3-Clause (68 models). The `LICENSE` file inside each model folder is authoritative; keep it with the model when you redistribute. Trademarks belong to their owners.*
 
 ## 원본에서 바꾼 것
 
 - xacro 를 펼치고 `collision`·`inertial` 을 뺐습니다. 메시 경로는 상대 경로입니다.
-- 균형추처럼 6축 사슬 밖에서 따라 움직이는 관절은 고정했습니다(ES165RD II, ES200RD II-120, GP225, M-900iA/260L, M-900iB/700).
-- 메시는 원본 그대로이고 두 가지만 고쳤습니다: DAE 에 섞여 있던 Blender 조명 제거(CRX-10iA/L Paint, M-20iD/35), STL 의 빈 법선 채우기.
+- 균형추처럼 6축 사슬 밖에서 따라 움직이는 관절은 고정했습니다(GP225, M-900iA/260L, M-900iB/700).
+- 메시는 아래 7개만 고쳤고 나머지는 원본과 같습니다.
+  - DAE 에 섞여 있던 Blender 조명 제거: `crx10ia_lp/j1.dae`, `m20_35_18d/j2.dae`
+  - STL 의 빈 법선 채우기: `m10ia/link_4.stl`, `gp110`·`mh110` 의 `link_1.stl` · `link_3.stl`
+- ES165RD II · ES200RD II-120 은 원본 xacro 가 없는 메시 이름을 가리켜, 같은 폴더의 해당 축 메시로 이었습니다.
 - HS220(= HDR220-26)의 J3 최고 속도를 제조사 매뉴얼의 110°/s 로 맞췄습니다(원본 115°/s).
 
 ## 주행축(주행레일)
 
 제조사 URDF 에는 주행레일 모델이 없습니다. 대신 `robot.json` 의 `track` 으로 로봇 전체를 직선으로 움직이는 부가축을 줍니다.
-`hyundai/hs220` 과 `fanuc/m20id_25` 에 예시 값이 들어 있고, 다른 기종에도 같은 항목을 더하면 됩니다. 범위와 속도는 설비에 맞게 고치십시오.
+`hyundai/hs220` 과 `fanuc/m20id_25` 에 예시 값이 들어 있고, FANUC 과 HYUNDAI 의 다른 기종에도 같은 항목을 더하면 됩니다. **YASKAWA 시뮬레이터는 주행축을 지원하지 않습니다.** 범위와 속도는 설비에 맞게 고치십시오.
 
 ```json
 "track": { "min": -2500, "max": 2500, "speed": 1.0, "jog_speed": 0.2, "dir": "+X" }

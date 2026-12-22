@@ -2,7 +2,7 @@
 <!-- SPDX-License-Identifier: Apache-2.0 (see LICENSE)
      LR Mate/25-19A (M-20iB/25): modified from https://github.com/FANUC-CORPORATION/fanuc_description @ fb40c9803a82, fanuc_lrmate_description/robot/lrmate25_19a.urdf.xacro
      xacro expanded; collision and inertial removed; mesh paths made relative; joints outside the 6-axis chain fixed;
-     stray lights removed from DAE and missing normals filled in STL -->
+     where present, stray lights removed from DAE and missing normals filled in STL -->
 <robot name="lrmate25_19a">
   <link name="base_link">
     <visual>

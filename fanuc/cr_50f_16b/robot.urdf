@@ -2,7 +2,7 @@
 <!-- SPDX-License-Identifier: Apache-2.0 (see LICENSE)
      CR/50F-16B (CR-35iB): modified from https://github.com/FANUC-CORPORATION/fanuc_description @ fb40c9803a82, fanuc_cr_description/robot/cr_50f_16b.urdf.xacro
      xacro expanded; collision and inertial removed; mesh paths made relative; joints outside the 6-axis chain fixed;
-     stray lights removed from DAE and missing normals filled in STL -->
+     where present, stray lights removed from DAE and missing normals filled in STL -->
 <robot name="cr_50f_16b">
   <link name="base_link">
     <visual>

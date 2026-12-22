@@ -2,7 +2,7 @@
 <!-- SPDX-License-Identifier: BSD-3-Clause (see LICENSE)
      M-20iA: modified from https://github.com/ros-industrial/fanuc @ d8f42bd73584, fanuc_m20ia_support/urdf/m20ia.xacro
      xacro expanded; collision and inertial removed; mesh paths made relative; joints outside the 6-axis chain fixed;
-     stray lights removed from DAE and missing normals filled in STL -->
+     where present, stray lights removed from DAE and missing normals filled in STL -->
 <robot name="m20ia">
   <link name="base_link">
     <visual>
