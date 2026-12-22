@@ -1,0 +1,8 @@
+{
+  "model": "AR2010",
+  "urdf": "robot.urdf",
+  "type": "YR-1-06VXH25-A11",
+  "source": "https://github.com/Yaskawa-Global/motoman_ros2_support_packages@a77f186048bd3c35fc3bb5142f9d9270dbebe69f",
+  "source_file": "motoman_ar2010_support/urdf/ar2010.xacro",
+  "license": "BSD-3-Clause"
+}

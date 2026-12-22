@@ -1,0 +1,8 @@
+{
+  "model": "GP165R",
+  "urdf": "robot.urdf",
+  "type": "YR-1-06VR165-A00",
+  "source": "https://github.com/Yaskawa-Global/motoman_ros2_support_packages@a77f186048bd3c35fc3bb5142f9d9270dbebe69f",
+  "source_file": "motoman_gp165r_support/urdf/gp165r.xacro",
+  "license": "BSD-3-Clause"
+}

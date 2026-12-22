@@ -1,0 +1,8 @@
+{
+  "model": "MH110",
+  "urdf": "robot.urdf",
+  "type": "YR-MS100/MH110-A00",
+  "source": "https://github.com/Yaskawa-Global/motoman_ros2_support_packages@a77f186048bd3c35fc3bb5142f9d9270dbebe69f",
+  "source_file": "motoman_mh110_support/urdf/mh110.xacro",
+  "license": "BSD-3-Clause"
+}

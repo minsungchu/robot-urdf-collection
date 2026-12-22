@@ -1,0 +1,22 @@
+{
+  "model": "HS220",
+  "urdf": "robot.urdf",
+  "controller": "hi5",
+  "reach": 2.666,
+  "home": [
+    0,
+    90,
+    0,
+    0,
+    -90,
+    0
+  ],
+  "track": {
+    "max": 3700,
+    "speed": 1.0,
+    "jog_speed": 0.2
+  },
+  "source": "https://github.com/hyundai-robotics/hdr_description@8512ee3a110e9e75967d3e1fda8477d0ba6fcd05",
+  "source_file": "urdf/robots/hdr220_26/hdr220_26.urdf.xacro",
+  "license": "BSD-3-Clause"
+}

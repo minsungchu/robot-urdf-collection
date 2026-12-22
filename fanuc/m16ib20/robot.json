@@ -1,0 +1,9 @@
+{
+  "name": "M-16iB/20",
+  "world_link": "base",
+  "tool_link": "tool0",
+  "j23_factor": 1.0,
+  "source": "https://github.com/ros-industrial/fanuc@d8f42bd73584b255df87098395512538882caea1",
+  "source_file": "fanuc_m16ib_support/urdf/m16ib20.xacro",
+  "license": "BSD-3-Clause"
+}

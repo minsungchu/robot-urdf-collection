@@ -1,0 +1,219 @@
+<?xml version="1.0"?>
+<!-- SPDX-License-Identifier: BSD-3-Clause (see LICENSE)
+     HS220: modified from https://github.com/hyundai-robotics/hdr_description @ 8512ee3a110e, urdf/robots/hdr220_26/hdr220_26.urdf.xacro
+     xacro expanded; collision and inertial removed; mesh paths made relative; joints outside the 6-axis chain fixed;
+     stray lights removed from DAE and missing normals filled in STL; j3 velocity set to 1.920 rad/s -->
+<robot name="hs220">
+  <material name="ivory">
+    <color rgba="1.0 0.945 0.773 1.0" />
+  </material>
+  <material name="black">
+    <color rgba="0.2 0.2 0.2 1.0" />
+  </material>
+  <material name="gray">
+    <color rgba="0.3 0.3 0.3 1.0" />
+  </material>
+  <link name="base_link">
+    <visual>
+      <geometry>
+        <mesh filename="meshes/base_body.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="ivory" />
+    </visual>
+  </link>
+  <link name="lower_frame_link">
+    <visual>
+      <geometry>
+        <mesh filename="meshes/lower_frame.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="ivory" />
+    </visual>
+  </link>
+  <link name="upper_frame_link">
+    <visual>
+      <geometry>
+        <mesh filename="meshes/upper_frame.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="ivory" />
+    </visual>
+  </link>
+  <link name="arm_link">
+    <visual>
+      <geometry>
+        <mesh filename="meshes/arm.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="ivory" />
+    </visual>
+  </link>
+  <link name="wrist_body_link">
+    <visual>
+      <origin rpy="0 0 0" xyz="1.25 0 -0.008" />
+      <geometry>
+        <mesh filename="meshes/wrist_body.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="ivory" />
+    </visual>
+  </link>
+  <link name="wrist_holder_link">
+    <visual>
+      <geometry>
+        <mesh filename="meshes/wrist_holder.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="ivory" />
+    </visual>
+  </link>
+  <link name="flange_link">
+    <visual>
+      <origin rpy="0 0 0" xyz="-0.22 0 0" />
+      <geometry>
+        <mesh filename="meshes/flange.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="gray" />
+    </visual>
+  </link>
+  <link name="motor_s">
+    <visual>
+      <origin rpy="0 0 0" xyz="-0.311 0 -1.707" />
+      <geometry>
+        <mesh filename="meshes/motor_s.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="black" />
+    </visual>
+  </link>
+  <link name="motor_h">
+    <visual>
+      <geometry>
+        <mesh filename="meshes/motor_s.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="black" />
+    </visual>
+  </link>
+  <link name="motor_v">
+    <visual>
+      <geometry>
+        <mesh filename="meshes/motor_s.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="black" />
+    </visual>
+  </link>
+  <link name="motor_r2">
+    <visual>
+      <geometry>
+        <mesh filename="meshes/motor_r2.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="black" />
+    </visual>
+  </link>
+  <link name="motor_b">
+    <visual>
+      <geometry>
+        <mesh filename="meshes/motor_r2.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="black" />
+    </visual>
+  </link>
+  <link name="motor_r1">
+    <visual>
+      <geometry>
+        <mesh filename="meshes/motor_r2.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="black" />
+    </visual>
+  </link>
+  <joint name="j1" type="revolute">
+    <parent link="base_link" />
+    <child link="lower_frame_link" />
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit effort="4720.8" lower="-3.142" upper="3.142" velocity="2.094" />
+  </joint>
+  <joint name="j2" type="revolute">
+    <parent link="lower_frame_link" />
+    <child link="upper_frame_link" />
+    <origin rpy="0 1.5708 0" xyz="0.312 0 0.608" />
+    <axis xyz="0 -1 0" />
+    <limit effort="4990.6" lower="0.175" upper="2.705" velocity="1.833" />
+  </joint>
+  <joint name="j3" type="revolute">
+    <parent link="upper_frame_link" />
+    <child link="arm_link" />
+    <origin rpy="0 0 0" xyz="0 0 1.1" />
+    <axis xyz="0 -1 0" />
+    <limit effort="4990.6" lower="-1.396" upper="3.316" velocity="1.920" />
+  </joint>
+  <joint name="j4" type="revolute">
+    <parent link="arm_link" />
+    <child link="wrist_body_link" />
+    <origin rpy="0 0 0" xyz="0 0 0.23" />
+    <axis xyz="1 0 0" />
+    <limit effort="1086.8" lower="-6.284" upper="6.284" velocity="2.531" />
+  </joint>
+  <joint name="j5" type="revolute">
+    <parent link="wrist_body_link" />
+    <child link="wrist_holder_link" />
+    <origin rpy="0 0 0" xyz="1.25 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit effort="1099.7" lower="-2.234" upper="2.234" velocity="2.531" />
+  </joint>
+  <joint name="j6" type="revolute">
+    <parent link="wrist_holder_link" />
+    <child link="flange_link" />
+    <origin rpy="0 0 0" xyz="0.22 0 0" />
+    <axis xyz="1 0 0" />
+    <limit effort="725.8" lower="-6.284" upper="6.284" velocity="3.84" />
+  </joint>
+  <joint name="joint_motor_s" type="fixed">
+    <parent link="lower_frame_link" />
+    <child link="motor_s" />
+    <origin rpy="1.5708 0 0" xyz="0 0.152 0.399" />
+    <axis xyz="1 0 0" />
+  </joint>
+  <joint name="joint_motor_h" type="fixed">
+    <parent link="lower_frame_link" />
+    <child link="motor_h" />
+    <origin rpy="0 0 0" xyz="0 0.0935 -1.101" />
+    <axis xyz="1 0 0" />
+  </joint>
+  <joint name="joint_motor_v" type="fixed">
+    <parent link="arm_link" />
+    <child link="motor_v" />
+    <origin rpy="0 0 0" xyz="-0.312 0 -1.708" />
+    <axis xyz="1 0 0" />
+  </joint>
+  <joint name="joint_motor_r2" type="fixed">
+    <parent link="arm_link" />
+    <child link="motor_r2" />
+    <origin rpy="0 0 0" xyz="-0.311 -0.002 -1.841" />
+    <axis xyz="1 0 0" />
+  </joint>
+  <joint name="joint_motor_b" type="fixed">
+    <parent link="arm_link" />
+    <child link="motor_b" />
+    <origin rpy="0 0 0" xyz="-0.311 0 -1.709" />
+    <axis xyz="1 0 0" />
+  </joint>
+  <joint name="joint_motor_r1" type="fixed">
+    <parent link="arm_link" />
+    <child link="motor_r1" />
+    <origin rpy="0 0 0" xyz="-0.312 -0.14 -1.709" />
+    <axis xyz="1 0 0" />
+  </joint>
+  <link name="base" />
+  <joint name="base_link-base" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <parent link="base_link" />
+    <child link="base" />
+  </joint>
+  <link name="flange" />
+  <joint name="flange_link-flange" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <parent link="flange_link" />
+    <child link="flange" />
+  </joint>
+  <link name="tool0" />
+  <joint name="flange-tool0" type="fixed">
+    <origin rpy="0 1.5708 0" xyz="0 0 0" />
+    <parent link="flange" />
+    <child link="tool0" />
+  </joint>
+</robot>

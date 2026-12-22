@@ -1,0 +1,16 @@
+{
+  "model": "GP12",
+  "urdf": "robot.urdf",
+  "type": "YR-1-06VXH12-A00",
+  "pulse_per_deg": [
+    1413.533,
+    2377.997,
+    1945.597,
+    1415.33,
+    1384.462,
+    645.728
+  ],
+  "source": "https://github.com/Yaskawa-Global/motoman_ros2_support_packages@a77f186048bd3c35fc3bb5142f9d9270dbebe69f",
+  "source_file": "motoman_gp12_support/urdf/gp12.xacro",
+  "license": "BSD-3-Clause"
+}

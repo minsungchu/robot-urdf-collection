@@ -1,0 +1,4 @@
+# 줄바꿈을 바꾸면 catalog.json 의 SHA-256 이 어긋난다
+* -text
+*.dae -diff linguist-vendored
+*.stl binary

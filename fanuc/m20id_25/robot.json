@@ -1,0 +1,16 @@
+{
+  "name": "M-20/25-18D (M-20iD/25)",
+  "world_link": "wbase",
+  "tool_link": "fanuc_flange",
+  "j23_factor": 1.0,
+  "track": {
+    "min": -2500,
+    "max": 2500,
+    "speed": 1.0,
+    "jog_speed": 0.2,
+    "dir": "+X"
+  },
+  "source": "https://github.com/FANUC-CORPORATION/fanuc_description@fb40c9803a826ba68c7c8e28ba904a25efa7fcd2",
+  "source_file": "fanuc_m20_description/robot/m20_25_18d.urdf.xacro",
+  "license": "Apache-2.0"
+}

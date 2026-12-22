@@ -1,0 +1,17 @@
+{
+  "model": "HDF8-8",
+  "urdf": "robot.urdf",
+  "controller": "hi6",
+  "reach": 0.832,
+  "home": [
+    0,
+    90,
+    0,
+    0,
+    -90,
+    0
+  ],
+  "source": "https://github.com/hyundai-robotics/hdr_description@8512ee3a110e9e75967d3e1fda8477d0ba6fcd05",
+  "source_file": "urdf/robots/hdf8_8/hdf8_8.urdf.xacro",
+  "license": "BSD-3-Clause"
+}

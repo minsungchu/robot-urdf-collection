@@ -1,0 +1,9 @@
+{
+  "name": "R-2000/210F-31C (R-2000iC/210L)",
+  "world_link": "wbase",
+  "tool_link": "fanuc_flange",
+  "j23_factor": 1.0,
+  "source": "https://github.com/FANUC-CORPORATION/fanuc_description@fb40c9803a826ba68c7c8e28ba904a25efa7fcd2",
+  "source_file": "fanuc_r2000_description/robot/r2000ic_210l.urdf.xacro",
+  "license": "Apache-2.0"
+}

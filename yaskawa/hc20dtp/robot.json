@@ -1,0 +1,8 @@
+{
+  "model": "HC20DTP",
+  "urdf": "robot.urdf",
+  "type": "YR-1-06VXCP20-B00",
+  "source": "https://github.com/Yaskawa-Global/motoman_ros2_support_packages@a77f186048bd3c35fc3bb5142f9d9270dbebe69f",
+  "source_file": "motoman_hc20_support/urdf/hc20dtp.xacro",
+  "license": "BSD-3-Clause"
+}

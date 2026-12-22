@@ -1,0 +1,9 @@
+{
+  "name": "M-710iC/50E",
+  "world_link": "wbase",
+  "tool_link": "fanuc_flange",
+  "j23_factor": 1.0,
+  "source": "https://github.com/FANUC-CORPORATION/fanuc_description@fb40c9803a826ba68c7c8e28ba904a25efa7fcd2",
+  "source_file": "fanuc_m710_description/robot/m710ic_50e.urdf.xacro",
+  "license": "Apache-2.0"
+}

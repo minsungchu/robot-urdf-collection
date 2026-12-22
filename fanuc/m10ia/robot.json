@@ -1,0 +1,9 @@
+{
+  "name": "M-10iA",
+  "world_link": "base",
+  "tool_link": "tool0",
+  "j23_factor": 1.0,
+  "source": "https://github.com/ros-industrial/fanuc@d8f42bd73584b255df87098395512538882caea1",
+  "source_file": "fanuc_m10ia_support/urdf/m10ia.xacro",
+  "license": "BSD-3-Clause"
+}
