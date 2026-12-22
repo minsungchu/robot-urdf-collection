@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <!-- SPDX-License-Identifier: Apache-2.0 (see LICENSE)
      CRX-5iA: modified from https://github.com/FANUC-CORPORATION/fanuc_description @ fb40c9803a82, fanuc_crx_description/robot/crx5ia.urdf.xacro
-     xacro expanded; collision and inertial removed; mesh paths made relative; joints outside the 6-axis chain fixed;
+     xacro expanded; mesh paths made relative; joints outside the 6-axis chain fixed;
      where present, stray lights removed from DAE and missing normals filled in STL -->
 <robot name="crx5ia">
   <link name="base_link">
@@ -11,6 +11,17 @@
         <mesh filename="meshes/base.dae" />
       </geometry>
     </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="collision/base.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="2.695" />
+      <origin xyz="-0.02329 -0.00113 0.04668" />
+      <inertia ixx="0.004082061" ixy="0.000281666" ixz="0.001055913" iyy="0.008721822" iyz="4.52295E-05" izz="0.009813918" />
+    </inertial>
   </link>
   <link name="J1_link">
     <visual>
@@ -19,6 +30,17 @@
         <mesh filename="meshes/j1.dae" />
       </geometry>
     </visual>
+    <collision>
+      <origin rpy="0 0 -1.5707963267948966" xyz="0 0 -0.185" />
+      <geometry>
+        <mesh filename="collision/j1.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="5.173" />
+      <origin xyz="-0.00223 -0.04084 -0.03" />
+      <inertia ixx="0.027098156" ixy="-0.000166078" ixz="-0.000127776" iyy="0.015731396" iyz="-0.005631899" izz="0.0195838" />
+    </inertial>
   </link>
   <link name="J2_link">
     <visual>
@@ -27,6 +49,17 @@
         <mesh filename="meshes/j2.dae" />
       </geometry>
     </visual>
+    <collision>
+      <origin rpy="0 0 -1.5707963267948966" xyz="-0.0 0 -0.185" />
+      <geometry>
+        <mesh filename="collision/j2.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="5.014" />
+      <origin xyz="0.00013 -0.14378 0.18566" />
+      <inertia ixx="0.183168026" ixy="-3.67741E-05" ixz="0.000192371" iyy="0.178671177" iyz="0.01360861" izz="0.013395386" />
+    </inertial>
   </link>
   <link name="J3_link">
     <visual>
@@ -35,6 +68,17 @@
         <mesh filename="meshes/j3.dae" />
       </geometry>
     </visual>
+    <collision>
+      <origin rpy="0 0 -1.5707963267948966" xyz="-0.0 0 -0.595" />
+      <geometry>
+        <mesh filename="collision/j3.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="3.133" />
+      <origin xyz="0.0303 -0.01286 -0.0002" />
+      <inertia ixx="0.005769799" ixy="0.001344252" ixz="1.14634E-05" iyy="0.008568956" iyz="1.8629E-06" izz="0.009083218" />
+    </inertial>
   </link>
   <link name="J4_link">
     <visual>
@@ -43,6 +87,17 @@
         <mesh filename="meshes/j4.dae" />
       </geometry>
     </visual>
+    <collision>
+      <origin rpy="0 0 -1.5707963267948966" xyz="-0.0 0 -0.595" />
+      <geometry>
+        <mesh filename="collision/j4.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="3.508" />
+      <origin xyz="0.28287 0.00109 0.00019" />
+      <inertia ixx="0.003276324" ixy="-0.00164576" ixz="-1.35414E-05" iyy="0.053727933" iyz="-4.1252E-06" izz="0.053791595" />
+    </inertial>
   </link>
   <link name="J5_link">
     <visual>
@@ -51,6 +106,17 @@
         <mesh filename="meshes/j5.dae" />
       </geometry>
     </visual>
+    <collision>
+      <origin rpy="0 0 -1.5707963267948966" xyz="-0.43 0 -0.595" />
+      <geometry>
+        <mesh filename="collision/j5.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="2.434" />
+      <origin xyz="0.01442 -0.09491 0.00164" />
+      <inertia ixx="0.006167974" ixy="-0.001284188" ixz="-2.28931E-05" iyy="0.003922645" iyz="-0.00029073" izz="0.007292078" />
+    </inertial>
   </link>
   <link name="J6_link">
     <visual>
@@ -59,6 +125,17 @@
         <mesh filename="meshes/j6.dae" />
       </geometry>
     </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="collision/j6.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="1.272" />
+      <origin xyz="0.10028 0.00052 0.00002" />
+      <inertia ixx="0.00143989" ixy="1.06324E-05" ixz="-7.92E-08" iyy="0.001354656" iyz="-2.602E-07" izz="0.001399779" />
+    </inertial>
   </link>
   <joint name="J1" type="revolute">
     <origin rpy="0 0 0" xyz="0 0 0.185" />

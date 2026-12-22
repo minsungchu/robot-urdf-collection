@@ -1,8 +1,9 @@
 <?xml version="1.0"?>
 <!-- SPDX-License-Identifier: BSD-3-Clause (see LICENSE)
      HDF8-8: modified from https://github.com/hyundai-robotics/hdr_description @ 8512ee3a110e, urdf/robots/hdf8_8/hdf8_8.urdf.xacro
-     xacro expanded; collision and inertial removed; mesh paths made relative; joints outside the 6-axis chain fixed;
-     where present, stray lights removed from DAE and missing normals filled in STL -->
+     xacro expanded; mesh paths made relative; joints outside the 6-axis chain fixed;
+     where present, stray lights removed from DAE and missing normals filled in STL
+     WARNING: upstream leaves most centers of mass at 0 0 0; do not trust gravity or torque results -->
 <robot name="hdf8_8">
   <material name="white">
     <color rgba="1.0 1.0 1.0 1.0" />
@@ -17,6 +18,16 @@
       </geometry>
       <material name="white" />
     </visual>
+    <collision>
+      <geometry>
+        <mesh filename="collision/base_body.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="31.2543" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <inertia ixx="0.2232" ixy="0" ixz="0" iyy="0.255" iyz="0" izz="0.2208" />
+    </inertial>
   </link>
   <link name="lower_frame_link">
     <visual>
@@ -25,6 +36,16 @@
       </geometry>
       <material name="white" />
     </visual>
+    <collision>
+      <geometry>
+        <mesh filename="collision/lower_frame.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="44.2299" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <inertia ixx="0.5561" ixy="0" ixz="0" iyy="0.5181" iyz="0" izz="0.3677" />
+    </inertial>
   </link>
   <link name="upper_frame_link">
     <visual>
@@ -34,6 +55,17 @@
       </geometry>
       <material name="white" />
     </visual>
+    <collision>
+      <origin rpy="0 1.5708 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="collision/upper_frame.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="22.4028" />
+      <origin rpy="0 1.5708 0" xyz="0 0 0" />
+      <inertia ixx="0.1485" ixy="0" ixz="0" iyy="0.7105" iyz="0" izz="0.7511" />
+    </inertial>
   </link>
   <link name="arm_link">
     <visual>
@@ -42,6 +74,16 @@
       </geometry>
       <material name="white" />
     </visual>
+    <collision>
+      <geometry>
+        <mesh filename="collision/arm.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="14.2656" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <inertia ixx="0.0538" ixy="0" ixz="0" iyy="0.0804" iyz="0" izz="0.07186" />
+    </inertial>
   </link>
   <link name="wrist_body_link">
     <visual>
@@ -51,6 +93,17 @@
       </geometry>
       <material name="white" />
     </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="-0.04 0 0" />
+      <geometry>
+        <mesh filename="collision/wrist_body.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="7.0632" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <inertia ixx="0.01598" ixy="0" ixz="0" iyy="0.0557" iyz="0" izz="0.0566" />
+    </inertial>
   </link>
   <link name="wrist_holder_link">
     <visual>
@@ -59,6 +112,16 @@
       </geometry>
       <material name="white" />
     </visual>
+    <collision>
+      <geometry>
+        <mesh filename="collision/wrist_holder.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="3.8171" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <inertia ixx="0.0034" ixy="0" ixz="0" iyy="0.0066" iyz="0" izz="0.0059" />
+    </inertial>
   </link>
   <link name="flange_link">
     <visual>
@@ -67,6 +130,16 @@
       </geometry>
       <material name="gray" />
     </visual>
+    <collision>
+      <geometry>
+        <mesh filename="collision/flange.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.4672" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <inertia ixx="0.0001" ixy="0" ixz="0" iyy="0.0001" iyz="0" izz="0.0001" />
+    </inertial>
   </link>
   <joint name="j1" type="revolute">
     <parent link="base_link" />

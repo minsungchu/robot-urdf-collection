@@ -1,9 +1,9 @@
-"""제조사가 공개한 xacro 를 정적 URDF + 시각 메시로 바꿔 fanuc/ yaskawa/ hyundai/ 를 다시 만든다.
+"""제조사가 공개한 xacro 를 정적 URDF + 메시로 바꿔 fanuc/ yaskawa/ hyundai/ 를 다시 만든다.
 
     uv run --with xacrodoc python tools/build.py <원본을 받아 둘 폴더>
 
 원본은 아래 SOURCES 의 커밋으로 고정한다. 6축 직렬 로봇만 넣는다(7축·양팔·5축·포지셔너는 뺀다).
-바꾸는 것: xacro 전개, collision·inertial 제거, 메시 경로를 상대 경로로, 균형추 같은 곁가지 관절은 고정, 메시에 섞인 조명 제거와
+바꾸는 것: xacro 전개, 메시 경로를 상대 경로로, 균형추 같은 곁가지 관절은 고정, 메시에 섞인 조명 제거와
 빈 법선 채우기, 아래 표의 값.
 """
 from __future__ import annotations
@@ -205,8 +205,6 @@ def convert(src: Path, repo: str, brand: str, f: Path):
     for el in list(robot):
         if el.tag in ("transmission", "gazebo", "ros2_control"):
             robot.remove(el)
-        for drop in el.findall("collision") + el.findall("inertial"):
-            el.remove(drop)
         if el.tag == "joint" and el.get("type") != "fixed" and el not in axes:   # 균형추·피스톤: 시뮬레이터는 6축만 움직인다
             el.set("type", "fixed")
             froze.append(el.get("name"))
@@ -215,15 +213,23 @@ def convert(src: Path, repo: str, brand: str, f: Path):
         if (mid, el.get("name")) in VELOCITY:
             el.find("limit").set("velocity", VELOCITY[mid, el.get("name")])
         for sub in el.iter():                        # 앞 공백을 NaN 으로 읽는 로더가 있다
-            for a in ("xyz", "rpy"):
-                if sub.get(a) is not None:
-                    sub.set(a, " ".join(sub.get(a).split()))
+            for a, v in sub.attrib.items():
+                sub.set(a, " ".join(v.split()))
+        solid = {m for c in el.findall("collision") for m in c.iter("mesh")}
         for m in el.iter("mesh"):
             name = re.sub(r"^(package|file)://", "", m.get("filename"))
             file = Path(name) if name.startswith("/") else Path(packages.get_path(name.split("/")[0])) / name.split("/", 1)[1]
             if "motoman_es_support" in str(file) and not file.exists():   # 원본이 메시 이름만 덜 바꿨다: 1 2 3 5 6 = S L U B T
                 file = file.with_name({"1": "link_s", "2": "link_l", "3": "link_u", "5": "link_b", "6": "link_t"}[file.stem[-1]] + ".stl")
+            if not file.exists() and m in solid:     # GP35L: 원본 URDF 는 link_1.stl, 파일은 link_1_s.stl
+                file, = file.parent.glob(f"{file.stem}_*.stl")
             to = file.name
+            if m in solid:                           # 충돌 메시는 원본 그대로
+                (out / "collision").mkdir(exist_ok=True)
+                assert taken.setdefault(f"collision/{to}", file) == file, to
+                shutil.copyfile(file, out / "collision" / to)
+                m.set("filename", f"collision/{to}")
+                continue
             if taken.get(to, file) != file:          # 다른 폴더의 같은 이름
                 to = f"{file.parents[1].name}_{to}"
             assert taken.setdefault(to, file) == file, to
@@ -235,6 +241,10 @@ def convert(src: Path, repo: str, brand: str, f: Path):
     if froze:
         print(f"관절 고정 {brand}/{mid}: {' '.join(froze)}")
     robot.set("name", mid)
+    mass = [float(m.get("value")) for m in robot.findall("link/inertial/mass")]
+    # HYUNDAI 원본은 질량만 적고 무게중심을 거의 다 0 0 0 으로 비워 두었다
+    blank = [not any(nums(i.find("origin"))) for i in robot.findall("link/inertial")]
+    inertia = None if not mass else "incomplete" if sum(blank) * 2 > len(blank) else "source"
     (url, commit, _), lic = SOURCES[repo], spdx(repo, pkg)
     macro = "".join(p.read_text() for p in (pkg / "urdf").glob(f"{stem}_*macro.xacro")) if repo != "hdr_description" else ""
     name = title(brand, mid, stem, macro, pkg)
@@ -242,8 +252,9 @@ def convert(src: Path, repo: str, brand: str, f: Path):
     ET.indent(robot)
     (out / "robot.urdf").write_text(
         f'<?xml version="1.0"?>\n<!-- SPDX-License-Identifier: {lic} (see LICENSE)\n     {name}: modified from {url} @ {commit[:12]}, {rel}\n'
-        "     xacro expanded; collision and inertial removed; mesh paths made relative; joints outside the 6-axis chain fixed;\n     where present, stray lights removed from DAE and missing normals filled in STL"
-        f'{"; j3 velocity set to 1.920 rad/s" if mid == "hs220" else ""} -->\n' + ET.tostring(robot, encoding="unicode") + "\n")
+        "     xacro expanded; mesh paths made relative; joints outside the 6-axis chain fixed;\n     where present, stray lights removed from DAE and missing normals filled in STL"
+        f'{"; j3 velocity set to 1.920 rad/s" if mid == "hs220" else ""}'
+        f'{"""\n     WARNING: upstream leaves most centers of mass at 0 0 0; do not trust gravity or torque results""" if inertia == "incomplete" else ""} -->\n' + ET.tostring(robot, encoding="unicode") + "\n")
     r = reach(path)
     # 시뮬레이터마다 읽는 키: FANUC name·world_link·tool_link·j23_factor / YASKAWA·HYUNDAI model·urdf
     cfg = {"name": name, "world_link": base, "tool_link": tip, "j23_factor": 1.0} if brand == "fanuc" else {"model": name, "urdf": "robot.urdf"}
@@ -258,18 +269,18 @@ def convert(src: Path, repo: str, brand: str, f: Path):
     (out / "robot.json").write_text(json.dumps(cfg, ensure_ascii=False, indent=2) + "\n")
     (out / "LICENSE").write_text(licence(src, repo, pkg))
     limits = [[round(math.degrees(float(j.find("limit").get(k))), 1) for k in ("lower", "upper", "velocity")] for j in axes]
-    return {"brand": brand, "id": mid, "name": name, "reach_m": r, "track": mid in TRACKS, "license": lic, "source": url,
+    return {"brand": brand, "id": mid, "name": name, "reach_m": r, "mass_kg": round(sum(mass), 1) if mass else None, "inertia": inertia, "track": mid in TRACKS, "license": lic, "source": url,
             "joints_deg": limits}, None
 
 
 def models(robots):
     """기종 표 MODELS.md"""
-    rows = [f"# 전체 기종 ({len(robots)}종)", "", "[README](README.md)로 돌아가기. 도달 거리는 J1 축에서 손목 중심까지의 최대 수평 거리입니다."]
+    rows = [f"# 전체 기종 ({len(robots)}종)", "", "[README](README.md)로 돌아가기. 도달 거리는 J1 축에서 손목 중심까지의 최대 수평 거리입니다. 질량은 URDF 링크 질량의 합이며, \"없음\"은 원본에 질량과 관성이 없는 기종입니다. ※ 는 원본이 무게중심을 비워 둔 기종이라 중력·토크 계산에 쓸 수 없습니다."]
     for brand, head in (("fanuc", "FANUC"), ("yaskawa", "YASKAWA"), ("hyundai", "HD HYUNDAI ROBOTICS")):
         mine = [r for r in robots if r["brand"] == brand]
-        rows += [f"\n## {head} ({len(mine)}종)\n", "| | 기종 | 폴더 | 도달 거리 | 크기 | 라이선스 |", "|---|---|---|---|---|---|"]
+        rows += [f"\n## {head} ({len(mine)}종)\n", "| | 기종 | 폴더 | 도달 거리 | 질량 | 크기 | 라이선스 |", "|---|---|---|---|---|---|---|"]
         rows += [f'| <img src="{r["thumbnail"]}" width="90"> | {r["name"]}{"<br>주행축 포함" if r["track"] else ""} | [`{brand}/{r["id"]}`]({brand}/{r["id"]}) '
-                 f'| {r["reach_m"]:.2f} m | {r["size"] / 2**20:.1f} MB | {r["license"]} |' for r in mine]
+                 f'| {r["reach_m"]:.2f} m | {f"""{r["mass_kg"]:g} kg{" ※" if r["inertia"] == "incomplete" else ""}""" if r["mass_kg"] else "없음"} | {r["size"] / 2**20:.1f} MB | {r["license"]} |' for r in mine]
     (ROOT / "MODELS.md").write_text("\n".join(rows) + "\n")
 
 

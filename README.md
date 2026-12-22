@@ -4,7 +4,8 @@ FANUC, YASKAWA, HD HYUNDAI ROBOTICS 의 6축 산업용 로봇 142종을 URDF(로
 
 *142 six-axis industrial robots as plain URDF folders. No ROS or xacro needed. Unofficial, converted from public ROS packages.*
 
-> 모양을 보고 관절을 움직이는 용도입니다. 충돌 형상과 질량이 없어 물리 시뮬레이션에는 쓸 수 없습니다.
+> 142종 모두 화면용 형상과 충돌 형상이 있습니다. 중력과 토크까지 계산할 수 있는 기종은 FANUC 71종입니다. [물리 시뮬레이션에 쓰기](docs/physics.md)를 보십시오.
+>
 > 상업적 사용과 재배포가 가능합니다. 조건은 [라이선스](#라이선스)를 보십시오.
 
 | <img src="thumbnails/fanuc-m20id_25.png" width="120"> | <img src="thumbnails/fanuc-crx10ia_l.png" width="120"> | <img src="thumbnails/fanuc-r2000ic_210f.png" width="120"> | <img src="thumbnails/yaskawa-gp7.png" width="120"> | <img src="thumbnails/yaskawa-gp225.png" width="120"> | <img src="thumbnails/hyundai-hs220.png" width="120"> |
@@ -15,7 +16,7 @@ FANUC, YASKAWA, HD HYUNDAI ROBOTICS 의 6축 산업용 로봇 142종을 URDF(로
 
 ## 빠른 시작
 
-전체는 632MB 입니다. 필요한 모델만 받으십시오. 아래는 YASKAWA GP7(3.7MB)을 받는 예입니다.
+전체는 687MB 입니다. 필요한 모델만 받으십시오. 아래는 YASKAWA GP7(4.2MB)을 받는 예입니다.
 
 ```bash
 git clone --depth 1 --filter=blob:none --sparse https://github.com/minsungchu/robot-urdf-collection
@@ -51,7 +52,8 @@ catalog.json            전체 목록 (프로그램에서 읽는 용도)
 <브랜드>/<모델 ID>/
 ├── robot.urdf          메시 경로는 이 폴더 기준 상대 경로
 ├── robot.json          표시 이름, 툴 링크, 원본 출처
-├── meshes/             화면 표시용 메시 (.dae, .stl)
+├── meshes/             화면용 메시 (.dae, .stl)
+├── collision/          충돌용 메시 (.stl)
 └── LICENSE             이 모델의 라이선스
 ```
 
@@ -61,6 +63,8 @@ catalog.json            전체 목록 (프로그램에서 읽는 용도)
 |---|---|
 | `brand`, `id`, `name` | 폴더 경로와 표시 이름 |
 | `reach_m` | URDF 로 계산한 J1 축에서 손목 중심까지의 최대 수평 거리 [m] |
+| `mass_kg` | 링크 질량의 합 [kg]. 원본에 없으면 `null` |
+| `inertia` | `"source"`: 원본의 질량·무게중심·관성, `"incomplete"`: 원본이 무게중심을 비워 둠, `null`: 없음 |
 | `joints_deg` | J1~J6 의 `[하한, 상한, 최고 속도]` [deg, deg, deg/s] |
 | `license`, `source` | SPDX 라이선스 이름과 원본 저장소 |
 | `track` | `robot.json` 에 주행축 설정이 있으면 `true` |
@@ -73,13 +77,13 @@ catalog.json            전체 목록 (프로그램에서 읽는 용도)
 
 원본에서 바꾼 주요 내용입니다. 전체는 [`tools/build.py`](tools/build.py)에 있습니다.
 
-- `collision` 과 `inertial` 을 뺐습니다. 충돌 검사나 동역학 계산에는 원본 저장소를 쓰십시오.
 - `transmission`, `gazebo`, `ros2_control` 태그와 부착용 `world`, `ee_link` 링크를 뺐습니다.
 - 로봇 이름을 폴더 이름과 같게 했습니다. 원본과 다른 이름을 쓰는 모델은 `m10id_8l`, `m20id_12l`, `m20id_25`, `hs220` 입니다.
 - 균형추처럼 6축 밖에서 따라 움직이는 관절을 고정했습니다: `gp225`, `m900ia260l`, `m900ib700`
 - 화면이 깨지는 메시 7개를 고쳤습니다.
   - DAE 에 섞인 조명 제거: `crx10ia_lp/j1.dae`, `m20_35_18d/j2.dae`
   - STL 의 빈 법선 채우기: `m10ia/link_4.stl`, `gp110` 과 `mh110` 의 `link_1.stl`, `link_3.stl`
+- `gp35l` 의 충돌 메시도 원본이 파일 이름을 다르게 적어 실제 파일로 연결했습니다.
 - `es165`, `es200_120` 은 원본이 없는 메시 파일을 가리켜, 같은 폴더의 해당 축 메시로 연결했습니다.
 - `hs220` 의 J3 최고 속도를 제조사 매뉴얼 값인 110°/s 로 바꿨습니다(원본은 115°/s).
 

@@ -1,8 +1,9 @@
 <?xml version="1.0"?>
 <!-- SPDX-License-Identifier: BSD-3-Clause (see LICENSE)
      HS220: modified from https://github.com/hyundai-robotics/hdr_description @ 8512ee3a110e, urdf/robots/hdr220_26/hdr220_26.urdf.xacro
-     xacro expanded; collision and inertial removed; mesh paths made relative; joints outside the 6-axis chain fixed;
-     where present, stray lights removed from DAE and missing normals filled in STL; j3 velocity set to 1.920 rad/s -->
+     xacro expanded; mesh paths made relative; joints outside the 6-axis chain fixed;
+     where present, stray lights removed from DAE and missing normals filled in STL; j3 velocity set to 1.920 rad/s
+     WARNING: upstream leaves most centers of mass at 0 0 0; do not trust gravity or torque results -->
 <robot name="hs220">
   <material name="ivory">
     <color rgba="1.0 0.945 0.773 1.0" />
@@ -20,6 +21,16 @@
       </geometry>
       <material name="ivory" />
     </visual>
+    <collision>
+      <geometry>
+        <mesh filename="collision/base_body.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="212.4525" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <inertia ixx="8.0534" ixy="0" ixz="0" iyy="11.7728" iyz="0" izz="16.4665" />
+    </inertial>
   </link>
   <link name="lower_frame_link">
     <visual>
@@ -28,6 +39,16 @@
       </geometry>
       <material name="ivory" />
     </visual>
+    <collision>
+      <geometry>
+        <mesh filename="collision/lower_frame.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="415.9115" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <inertia ixx="24.9038" ixy="0" ixz="0" iyy="32.199" iyz="0" izz="36.1335" />
+    </inertial>
   </link>
   <link name="upper_frame_link">
     <visual>
@@ -36,6 +57,16 @@
       </geometry>
       <material name="ivory" />
     </visual>
+    <collision>
+      <geometry>
+        <mesh filename="collision/upper_frame.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="149.0275" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <inertia ixx="28.1962" ixy="0" ixz="0" iyy="29.199" iyz="0" izz="4.4775" />
+    </inertial>
   </link>
   <link name="arm_link">
     <visual>
@@ -44,6 +75,16 @@
       </geometry>
       <material name="ivory" />
     </visual>
+    <collision>
+      <geometry>
+        <mesh filename="collision/arm.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="254.6605" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <inertia ixx="9.9531" ixy="0" ixz="0" iyy="38.4396" iyz="0" izz="34.8443" />
+    </inertial>
   </link>
   <link name="wrist_body_link">
     <visual>
@@ -53,6 +94,17 @@
       </geometry>
       <material name="ivory" />
     </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="1.25 0 -0.008" />
+      <geometry>
+        <mesh filename="collision/wrist_body.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="19.59" />
+      <origin rpy="0 0 0" xyz="1.25 0 -0.008" />
+      <inertia ixx="0.1209" ixy="0" ixz="0" iyy="0.2284" iyz="0" izz="0.2388" />
+    </inertial>
   </link>
   <link name="wrist_holder_link">
     <visual>
@@ -61,6 +113,16 @@
       </geometry>
       <material name="ivory" />
     </visual>
+    <collision>
+      <geometry>
+        <mesh filename="collision/wrist_holder.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="48.887" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <inertia ixx="0.5074" ixy="0" ixz="0" iyy="0.6284" iyz="0" izz="0.7214" />
+    </inertial>
   </link>
   <link name="flange_link">
     <visual>
@@ -70,6 +132,17 @@
       </geometry>
       <material name="gray" />
     </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="-0.22 0 0" />
+      <geometry>
+        <mesh filename="collision/flange.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="2.121" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <inertia ixx="0.0069" ixy="0" ixz="0" iyy="0.0035" iyz="0" izz="0.0035" />
+    </inertial>
   </link>
   <link name="motor_s">
     <visual>
@@ -79,6 +152,17 @@
       </geometry>
       <material name="black" />
     </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="-0.311 0 -1.707" />
+      <geometry>
+        <mesh filename="collision/motor_s.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <inertia ixx="1e-6" ixy="0" ixz="0" iyy="1e-6" iyz="0" izz="1e-6" />
+    </inertial>
   </link>
   <link name="motor_h">
     <visual>
@@ -87,6 +171,16 @@
       </geometry>
       <material name="black" />
     </visual>
+    <collision>
+      <geometry>
+        <mesh filename="collision/motor_s.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <inertia ixx="1e-6" ixy="0" ixz="0" iyy="1e-6" iyz="0" izz="1e-6" />
+    </inertial>
   </link>
   <link name="motor_v">
     <visual>
@@ -95,6 +189,16 @@
       </geometry>
       <material name="black" />
     </visual>
+    <collision>
+      <geometry>
+        <mesh filename="collision/motor_s.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <inertia ixx="1e-6" ixy="0" ixz="0" iyy="1e-6" iyz="0" izz="1e-6" />
+    </inertial>
   </link>
   <link name="motor_r2">
     <visual>
@@ -103,6 +207,16 @@
       </geometry>
       <material name="black" />
     </visual>
+    <collision>
+      <geometry>
+        <mesh filename="collision/motor_r2.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <inertia ixx="1e-6" ixy="0" ixz="0" iyy="1e-6" iyz="0" izz="1e-6" />
+    </inertial>
   </link>
   <link name="motor_b">
     <visual>
@@ -111,6 +225,16 @@
       </geometry>
       <material name="black" />
     </visual>
+    <collision>
+      <geometry>
+        <mesh filename="collision/motor_r2.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <inertia ixx="1e-6" ixy="0" ixz="0" iyy="1e-6" iyz="0" izz="1e-6" />
+    </inertial>
   </link>
   <link name="motor_r1">
     <visual>
@@ -119,6 +243,16 @@
       </geometry>
       <material name="black" />
     </visual>
+    <collision>
+      <geometry>
+        <mesh filename="collision/motor_r2.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <inertia ixx="1e-6" ixy="0" ixz="0" iyy="1e-6" iyz="0" izz="1e-6" />
+    </inertial>
   </link>
   <joint name="j1" type="revolute">
     <parent link="base_link" />

@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <!-- SPDX-License-Identifier: BSD-3-Clause (see LICENSE)
      GP50: modified from https://github.com/Yaskawa-Global/motoman_ros2_support_packages @ a77f186048bd, motoman_gp50_support/urdf/gp50.xacro
-     xacro expanded; collision and inertial removed; mesh paths made relative; joints outside the 6-axis chain fixed;
+     xacro expanded; mesh paths made relative; joints outside the 6-axis chain fixed;
      where present, stray lights removed from DAE and missing normals filled in STL -->
 <robot name="gp50">
   <link name="base_link">
@@ -13,6 +13,11 @@
         <color rgba="0.12941176470588237 0.14901960784313725 0.7490196078431373 1.0" />
       </material>
     </visual>
+    <collision>
+      <geometry>
+        <mesh filename="collision/base_link.stl" />
+      </geometry>
+    </collision>
   </link>
   <link name="link_1">
     <visual>
@@ -23,6 +28,11 @@
         <color rgba="0.12941176470588237 0.14901960784313725 0.7490196078431373 1.0" />
       </material>
     </visual>
+    <collision>
+      <geometry>
+        <mesh filename="collision/link_1.stl" />
+      </geometry>
+    </collision>
   </link>
   <link name="link_2">
     <visual>
@@ -33,6 +43,11 @@
         <color rgba="0.12941176470588237 0.14901960784313725 0.7490196078431373 1.0" />
       </material>
     </visual>
+    <collision>
+      <geometry>
+        <mesh filename="collision/link_2.stl" />
+      </geometry>
+    </collision>
   </link>
   <link name="link_3">
     <visual>
@@ -43,6 +58,11 @@
         <color rgba="0.12941176470588237 0.14901960784313725 0.7490196078431373 1.0" />
       </material>
     </visual>
+    <collision>
+      <geometry>
+        <mesh filename="collision/link_3.stl" />
+      </geometry>
+    </collision>
   </link>
   <link name="link_4">
     <visual>
@@ -53,6 +73,11 @@
         <color rgba="0.12941176470588237 0.14901960784313725 0.7490196078431373 1.0" />
       </material>
     </visual>
+    <collision>
+      <geometry>
+        <mesh filename="collision/link_4.stl" />
+      </geometry>
+    </collision>
   </link>
   <link name="link_5">
     <visual>
@@ -63,6 +88,11 @@
         <color rgba="0.12941176470588237 0.14901960784313725 0.7490196078431373 1.0" />
       </material>
     </visual>
+    <collision>
+      <geometry>
+        <mesh filename="collision/link_5.stl" />
+      </geometry>
+    </collision>
   </link>
   <link name="link_6">
     <visual>
@@ -73,6 +103,11 @@
         <color rgba="0.12941176470588237 0.14901960784313725 0.7490196078431373 1.0" />
       </material>
     </visual>
+    <collision>
+      <geometry>
+        <mesh filename="collision/link_6.stl" />
+      </geometry>
+    </collision>
   </link>
   <joint name="joint_1" type="revolute">
     <parent link="base_link" />

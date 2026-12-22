@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <!-- SPDX-License-Identifier: Apache-2.0 (see LICENSE)
      LR Mate/10-11A Food/Clean: modified from https://github.com/FANUC-CORPORATION/fanuc_description @ fb40c9803a82, fanuc_lrmate_description/robot/lrmate10_11afc.urdf.xacro
-     xacro expanded; collision and inertial removed; mesh paths made relative; joints outside the 6-axis chain fixed;
+     xacro expanded; mesh paths made relative; joints outside the 6-axis chain fixed;
      where present, stray lights removed from DAE and missing normals filled in STL -->
 <robot name="lrmate10_11afc">
   <link name="base_link">
@@ -11,6 +11,17 @@
         <mesh filename="meshes/base.dae" />
       </geometry>
     </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="collision/base.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="8.3" />
+      <origin xyz="-.0229 .0000229 .0978" />
+      <inertia ixx=".0533" ixy="-.0000114" ixz="-.00191" iyy=".0715" iyz=".000000706" izz=".0712" />
+    </inertial>
   </link>
   <link name="J1_link">
     <visual>
@@ -19,6 +30,17 @@
         <mesh filename="meshes/j1.dae" />
       </geometry>
     </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="collision/j1.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="11.1" />
+      <origin xyz=".0144 .000328 -.0617" />
+      <inertia ixx=".131" ixy=".000236" ixz="-.00677" iyy=".094" iyz=".0000712" izz=".0985" />
+    </inertial>
   </link>
   <link name="J2_link">
     <visual>
@@ -27,6 +49,17 @@
         <mesh filename="meshes/j2.dae" />
       </geometry>
     </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="collision/j2.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="19.6" />
+      <origin xyz="-.000213 .000368 .265" />
+      <inertia ixx=".823" ixy=".0000956" ixz=".000158" iyy=".775" iyz=".000446" izz=".122" />
+    </inertial>
   </link>
   <link name="J3_link">
     <visual>
@@ -35,6 +68,17 @@
         <mesh filename="meshes/j3.dae" />
       </geometry>
     </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="collision/j3.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="2.49" />
+      <origin xyz=".00103 .00127 .00775" />
+      <inertia ixx=".00714" ixy="-.0000904" ixz="-.000982" iyy=".00977" iyz=".000000126" izz=".0094" />
+    </inertial>
   </link>
   <link name="J4_link">
     <visual>
@@ -43,6 +87,17 @@
         <mesh filename="meshes/j4.dae" />
       </geometry>
     </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="collision/j4.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="4.09" />
+      <origin xyz=".332 -.0000617 .000894" />
+      <inertia ixx=".00758" ixy="-.00000847" ixz=".000045" iyy=".0668" iyz=".00000871" izz=".0684" />
+    </inertial>
   </link>
   <link name="J5_link">
     <visual>
@@ -51,6 +106,17 @@
         <mesh filename="meshes/j5.dae" />
       </geometry>
     </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="collision/j5.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value=".452" />
+      <origin xyz=".0244 .00105 -.00000729" />
+      <inertia ixx=".000339" ixy=".00001" ixz="-.0000000249" iyy=".000705" iyz="-.0000000226" izz=".000656" />
+    </inertial>
   </link>
   <link name="J6_link">
     <visual>
@@ -59,6 +125,17 @@
         <mesh filename="meshes/j6.dae" />
       </geometry>
     </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="collision/j6.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value=".0198" />
+      <origin xyz=".0836 -3.24E-19 -1.22E-18" />
+      <inertia ixx=".00000474" ixy="1.74E-21" ixz="-4.43E-21" iyy=".00000279" iyz="4.68E-22" izz=".00000279" />
+    </inertial>
   </link>
   <joint name="J1" type="revolute">
     <origin rpy="0 0 0" xyz="0 0 .4" />
