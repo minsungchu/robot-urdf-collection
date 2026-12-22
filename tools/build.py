@@ -140,7 +140,8 @@ def licence(src: Path, repo: str, pkg: Path) -> str:
     x, lic = ET.parse(pkg / "package.xml").getroot(), spdx(repo, pkg)
     who = ", ".join(dict.fromkeys(" ".join(e.text.split()) for t in ("author", "maintainer") for e in x.findall(t)))
     head = f"Copyright (c) Yaskawa and the authors of {pkg.name}: {who}\n{head}" \
-           f"The upstream repository has no LICENSE file; {pkg.name}/package.xml declares {lic}.\n\n"
+           f"The upstream repository has no LICENSE file; {pkg.name}/package.xml declares {lic}.\n" \
+           "The copyright line above and the license text below were added by robot-urdf-collection; they are not a notice issued by Yaskawa.\n\n"
     if lic == "Apache-2.0":
         return head + (src / "fanuc_description/LICENSES/Apache-2.0.txt").read_text()
     return head + "BSD 3-Clause License\n\n" + (src / "hdr_description/LICENSE").read_text().split("\n\n", 2)[2]
@@ -261,17 +262,15 @@ def convert(src: Path, repo: str, brand: str, f: Path):
             "joints_deg": limits}, None
 
 
-def readme(robots):
-    """README 의 기종 표를 다시 쓴다"""
-    rows = []
+def models(robots):
+    """기종 표 MODELS.md"""
+    rows = [f"# 전체 기종 ({len(robots)}종)", "", "[README](README.md)로 돌아가기. 도달 거리는 J1 축에서 손목 중심까지의 최대 수평 거리입니다."]
     for brand, head in (("fanuc", "FANUC"), ("yaskawa", "YASKAWA"), ("hyundai", "HD HYUNDAI ROBOTICS")):
         mine = [r for r in robots if r["brand"] == brand]
-        rows += [f"\n### {head} ({len(mine)}종)\n", "| | 기종 | 폴더 | 도달 거리 | 크기 | 라이선스 |", "|---|---|---|---|---|---|"]
-        rows += [f'| <img src="{r["thumbnail"]}" width="90"> | {r["name"]}{" · 주행축" if r["track"] else ""} | [`{brand}/{r["id"]}`]({brand}/{r["id"]}) '
+        rows += [f"\n## {head} ({len(mine)}종)\n", "| | 기종 | 폴더 | 도달 거리 | 크기 | 라이선스 |", "|---|---|---|---|---|---|"]
+        rows += [f'| <img src="{r["thumbnail"]}" width="90"> | {r["name"]}{"<br>주행축 포함" if r["track"] else ""} | [`{brand}/{r["id"]}`]({brand}/{r["id"]}) '
                  f'| {r["reach_m"]:.2f} m | {r["size"] / 2**20:.1f} MB | {r["license"]} |' for r in mine]
-    p = ROOT / "README.md"
-    head, tail = p.read_text().split("<!-- 기종 표 -->")[0], p.read_text().split("<!-- 기종 표 끝 -->")[1]
-    p.write_text(head + "<!-- 기종 표 -->\n" + "\n".join(rows) + "\n\n<!-- 기종 표 끝 -->" + tail)
+    (ROOT / "MODELS.md").write_text("\n".join(rows) + "\n")
 
 
 def main(src: Path):
@@ -302,7 +301,7 @@ def main(src: Path):
         r["size"] = sum(f["size"] for f in r["files"])
     robots.sort(key=lambda r: (r["brand"], r["id"]))
     (ROOT / "catalog.json").write_text(json.dumps({"version": 1, "robots": robots}, ensure_ascii=False, indent=1) + "\n")
-    readme(robots)
+    models(robots)
     print(len(robots), "종", sum(r["size"] for r in robots) // 2**20, "MB")
 
 

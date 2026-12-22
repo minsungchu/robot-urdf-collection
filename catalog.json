@@ -9664,8 +9664,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1832,
-     "sha256": "ab3ef9e91a66c75ac3d8664fa9eadd36a8d8c6e442eba1b50bff81056b555dda"
+     "size": 1962,
+     "sha256": "c082afa360b05f8b960f6c9c5ad7a71e5a0d69d0a47c39f54f3eb00ff3534514"
     },
     {
      "path": "meshes/base_link.stl",
@@ -9714,7 +9714,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-ar2010.png",
-   "size": 1715670
+   "size": 1715800
   },
   {
    "brand": "yaskawa",
@@ -9759,8 +9759,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 10593,
-     "sha256": "2b4a14422a18048ef063398f34b09e93c74b9d117f07da5327bf63d8622ed9b9"
+     "size": 10723,
+     "sha256": "420cfccb016df18d570624a66956bd56a9ca97482935584dbe99504f926d13d3"
     },
     {
      "path": "meshes/base_link.stl",
@@ -9809,7 +9809,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-es165.png",
-   "size": 2403046
+   "size": 2403176
   },
   {
    "brand": "yaskawa",
@@ -9854,8 +9854,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 10593,
-     "sha256": "2b4a14422a18048ef063398f34b09e93c74b9d117f07da5327bf63d8622ed9b9"
+     "size": 10723,
+     "sha256": "420cfccb016df18d570624a66956bd56a9ca97482935584dbe99504f926d13d3"
     },
     {
      "path": "meshes/base_link.stl",
@@ -9904,7 +9904,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-es200_120.png",
-   "size": 2530416
+   "size": 2530546
   },
   {
    "brand": "yaskawa",
@@ -9949,8 +9949,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1830,
-     "sha256": "37b748cb9224160aeb8437ceffc4f777995e4d2df810056a64f6dc3bf372384d"
+     "size": 1960,
+     "sha256": "54b47568429431594df7a6d6c133fcac52df0cfb745517d344b0c7c3ef22d8bb"
     },
     {
      "path": "meshes/base_link.stl",
@@ -9999,7 +9999,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp110.png",
-   "size": 2760192
+   "size": 2760322
   },
   {
    "brand": "yaskawa",
@@ -10044,8 +10044,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1811,
-     "sha256": "c8a7c49d666fd6482654e1dea9b9c53513a089a97af3919b4554875415f33e19"
+     "size": 1941,
+     "sha256": "139071af2eb75db4ad096992eec6bdf87c048e82a0e24ebea7a80b825998dbee"
     },
     {
      "path": "meshes/base_link.stl",
@@ -10094,7 +10094,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp12.png",
-   "size": 4007565
+   "size": 4007695
   },
   {
    "brand": "yaskawa",
@@ -10139,8 +10139,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1815,
-     "sha256": "a9bdb93909afc4808e9501ed42884281315f49cf109312d03cf866ff2f049996"
+     "size": 1945,
+     "sha256": "45aa75e627157fc7a3a1153b335560649524593a4a51533d78b11dabf77435f4"
     },
     {
      "path": "meshes/base_link.dae",
@@ -10189,7 +10189,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp165r.png",
-   "size": 2544532
+   "size": 2544662
   },
   {
    "brand": "yaskawa",
@@ -10234,8 +10234,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1815,
-     "sha256": "a9bdb93909afc4808e9501ed42884281315f49cf109312d03cf866ff2f049996"
+     "size": 1945,
+     "sha256": "45aa75e627157fc7a3a1153b335560649524593a4a51533d78b11dabf77435f4"
     },
     {
      "path": "meshes/base_link.dae",
@@ -10284,7 +10284,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp165r_equipped.png",
-   "size": 2544583
+   "size": 2544713
   },
   {
    "brand": "yaskawa",
@@ -10329,8 +10329,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1844,
-     "sha256": "f0f9ba2dd5bc9e33b7e57be2eab242161c70e63d779b38fceae98ba43826b275"
+     "size": 1974,
+     "sha256": "24b69935def6bff028e1ae3af4cb61d76c06a3476d7b889b7a7a25759e1e7f33"
     },
     {
      "path": "meshes/base_link.stl",
@@ -10379,7 +10379,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp180.png",
-   "size": 3786677
+   "size": 3786807
   },
   {
    "brand": "yaskawa",
@@ -10424,8 +10424,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1844,
-     "sha256": "f0f9ba2dd5bc9e33b7e57be2eab242161c70e63d779b38fceae98ba43826b275"
+     "size": 1974,
+     "sha256": "24b69935def6bff028e1ae3af4cb61d76c06a3476d7b889b7a7a25759e1e7f33"
     },
     {
      "path": "meshes/base_link.stl",
@@ -10474,7 +10474,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp180_120.png",
-   "size": 4240979
+   "size": 4241109
   },
   {
    "brand": "yaskawa",
@@ -10519,8 +10519,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1867,
-     "sha256": "6265c6c68fb881ed75aee37557c366a502708d3fa9b04d73991e22d2b6c56452"
+     "size": 1997,
+     "sha256": "0a0ed4961dc2274fa2e5c9a43a8daca08c72fac4ff7c7b7f1227dc75503cda4f"
     },
     {
      "path": "meshes/base_link.stl",
@@ -10569,7 +10569,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp200r.png",
-   "size": 2786103
+   "size": 2786233
   },
   {
    "brand": "yaskawa",
@@ -10614,8 +10614,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1815,
-     "sha256": "dc3dbe3afe2fbff0c1db0d05e8fd4cd013d6cfe1563cbbe187597e967f905a0e"
+     "size": 1945,
+     "sha256": "0f44c099fea0345480915308b547d1f2201482d57880eb3e0000ebe5dcaba3a2"
     },
     {
      "path": "meshes/base_link.dae",
@@ -10664,7 +10664,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp20hl.png",
-   "size": 3185299
+   "size": 3185429
   },
   {
    "brand": "yaskawa",
@@ -10709,8 +10709,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1813,
-     "sha256": "352a93f27a01a2ad0353e452fb3dc7fcb34538d8e478e8f685f11d66b47a477d"
+     "size": 1943,
+     "sha256": "a16eaf32120dbb8d59664f83da28a5bb9658ff5ad8e33b03d80ca56f15558187"
     },
     {
      "path": "meshes/base_link.dae",
@@ -10759,7 +10759,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp215.png",
-   "size": 928820
+   "size": 928950
   },
   {
    "brand": "yaskawa",
@@ -10804,8 +10804,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1813,
-     "sha256": "2f46edb46c6b26469b46093f806a7f4ae5ee5fd29f7345a81541a0092a3c98bd"
+     "size": 1943,
+     "sha256": "5b77f46f125637a15d6e0a187aeca552ffa985746cf0a96b18396244af67fab1"
     },
     {
      "path": "meshes/balancer_link_1.dae",
@@ -10864,7 +10864,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp225.png",
-   "size": 2614083
+   "size": 2614213
   },
   {
    "brand": "yaskawa",
@@ -10909,8 +10909,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1811,
-     "sha256": "d84cbdf738eca61a8937dfba90b234b241e220c7546198a92a07d80b1f1b02a0"
+     "size": 1941,
+     "sha256": "d1917e85df1fc8e954451db21b2c1877763ddb35fc23621291ec3092fa4e067a"
     },
     {
      "path": "meshes/base_link.dae",
@@ -10959,7 +10959,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp25.png",
-   "size": 3445076
+   "size": 3445206
   },
   {
    "brand": "yaskawa",
@@ -11004,8 +11004,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1813,
-     "sha256": "664d27e2bc2cf6ce7263e6b92f57492c628adc8483d58a51b6153f6d288d7b12"
+     "size": 1943,
+     "sha256": "428ed3ddb23e1c901d0f5af733310aeebabb18c2a85800a743f2f12aca177267"
     },
     {
      "path": "meshes/base_link.dae",
@@ -11054,7 +11054,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp250.png",
-   "size": 1206066
+   "size": 1206196
   },
   {
    "brand": "yaskawa",
@@ -11099,8 +11099,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1811,
-     "sha256": "d84cbdf738eca61a8937dfba90b234b241e220c7546198a92a07d80b1f1b02a0"
+     "size": 1941,
+     "sha256": "d1917e85df1fc8e954451db21b2c1877763ddb35fc23621291ec3092fa4e067a"
     },
     {
      "path": "meshes/base_link.dae",
@@ -11149,7 +11149,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp25_12.png",
-   "size": 3246133
+   "size": 3246263
   },
   {
    "brand": "yaskawa",
@@ -11194,8 +11194,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1811,
-     "sha256": "d84cbdf738eca61a8937dfba90b234b241e220c7546198a92a07d80b1f1b02a0"
+     "size": 1941,
+     "sha256": "d1917e85df1fc8e954451db21b2c1877763ddb35fc23621291ec3092fa4e067a"
     },
     {
      "path": "meshes/base_link.dae",
@@ -11244,7 +11244,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp25_20.png",
-   "size": 2847767
+   "size": 2847897
   },
   {
    "brand": "yaskawa",
@@ -11289,8 +11289,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1813,
-     "sha256": "fe554a2d1ddedbb8b412790dd8219e4aa3c4bd51068304e274f32458dce58d65"
+     "size": 1943,
+     "sha256": "6297d86f648a60221ffb3fd8144888b095777b2aa81a5a272eb49d6b213453a3"
     },
     {
      "path": "meshes/base_link.dae",
@@ -11339,7 +11339,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp35l.png",
-   "size": 2463736
+   "size": 2463866
   },
   {
    "brand": "yaskawa",
@@ -11384,8 +11384,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1809,
-     "sha256": "bbff2227e4f488cc38a402e68a06813f3ee31ba6f3c34d801ec69ffea3dd06ea"
+     "size": 1939,
+     "sha256": "ab0c85bb0c040906112c2a2773d2e09a8744fd766e6b0f3dec7f9bbf63e5c7ab"
     },
     {
      "path": "meshes/base_link.dae",
@@ -11434,7 +11434,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp4.png",
-   "size": 2707974
+   "size": 2708104
   },
   {
    "brand": "yaskawa",
@@ -11479,8 +11479,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1811,
-     "sha256": "4e2fe25f9d8a379ab9605484db0a601fb6cb4cbe7a6845a40745e1e9d3361d84"
+     "size": 1941,
+     "sha256": "4036dcb0eded49bd75ebe51c2572617c124414fbcddf7b7ff6a623ea424d9c6d"
     },
     {
      "path": "meshes/base_link.stl",
@@ -11529,7 +11529,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp50.png",
-   "size": 3500540
+   "size": 3500670
   },
   {
    "brand": "yaskawa",
@@ -11574,8 +11574,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1809,
-     "sha256": "032cfb94439c8b51a69ed9a0b94003ea575c0c713fa41143266628d45502b913"
+     "size": 1939,
+     "sha256": "ae3824e139b750573b4cef0699a839b9fb4d8e16994476de5c6fbd097784bcf9"
     },
     {
      "path": "meshes/base_link.stl",
@@ -11624,7 +11624,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp7.png",
-   "size": 3845118
+   "size": 3845248
   },
   {
    "brand": "yaskawa",
@@ -11669,8 +11669,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1813,
-     "sha256": "4a1336de371e7aa5eda014e9d3ea4682643b5bf1660dd32128cafd8a68ebbd33"
+     "size": 1943,
+     "sha256": "7c1488f6858fd9fa6fbe156dd132e2756bc0fe6937a97e27d6e71cb0664bbfc7"
     },
     {
      "path": "meshes/base_link.dae",
@@ -11719,7 +11719,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp70l.png",
-   "size": 2749920
+   "size": 2750050
   },
   {
    "brand": "yaskawa",
@@ -11764,8 +11764,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1809,
-     "sha256": "1216209d863bda6d7e166287aaff2e8c65aa17347ce2923e2786d0e040d859a2"
+     "size": 1939,
+     "sha256": "540bd0cf13f4b91a0abc32523fb4509091b9e1d06e81f50a844e8cbd4629365b"
     },
     {
      "path": "meshes/base_link.stl",
@@ -11814,7 +11814,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp8.png",
-   "size": 3632217
+   "size": 3632347
   },
   {
    "brand": "yaskawa",
@@ -11859,8 +11859,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1828,
-     "sha256": "869e83c732a73ca4fb4daf8297f1b6352161358c1e9621fb90ffd668a95fc2e4"
+     "size": 1958,
+     "sha256": "6cffd3208a6796808efc716876323f04feea88aae8034516df365c402f7be6a9"
     },
     {
      "path": "meshes/base_link.stl",
@@ -11909,7 +11909,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp88.png",
-   "size": 6519825
+   "size": 6519955
   },
   {
    "brand": "yaskawa",
@@ -11954,8 +11954,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1811,
-     "sha256": "16d77a9e3e854687eb3526e00ed19840082de068407e76efeedd43dc3785ad35"
+     "size": 1941,
+     "sha256": "6027d7b4f578c6566e796ef4f342b9f43c8ba505d98c39ad6ca880b64caf1d1a"
     },
     {
      "path": "meshes/base_link.dae",
@@ -12004,7 +12004,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-gp8l.png",
-   "size": 3173810
+   "size": 3173940
   },
   {
    "brand": "yaskawa",
@@ -12049,8 +12049,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1811,
-     "sha256": "f1d578773a22fb723c4011597212c00574af0313acd3f37717b7977a6e122e57"
+     "size": 1941,
+     "sha256": "09cb8c1c41063a2134ba2c5f9a5d401856c7e93865ec290f16e7bdcc57e305b0"
     },
     {
      "path": "meshes/base_link.dae",
@@ -12099,7 +12099,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-hc10.png",
-   "size": 2868423
+   "size": 2868553
   },
   {
    "brand": "yaskawa",
@@ -12144,8 +12144,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1811,
-     "sha256": "f1d578773a22fb723c4011597212c00574af0313acd3f37717b7977a6e122e57"
+     "size": 1941,
+     "sha256": "09cb8c1c41063a2134ba2c5f9a5d401856c7e93865ec290f16e7bdcc57e305b0"
     },
     {
      "path": "meshes/base_link.dae",
@@ -12194,7 +12194,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-hc10dt.png",
-   "size": 3186164
+   "size": 3186294
   },
   {
    "brand": "yaskawa",
@@ -12239,8 +12239,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1811,
-     "sha256": "f1d578773a22fb723c4011597212c00574af0313acd3f37717b7977a6e122e57"
+     "size": 1941,
+     "sha256": "09cb8c1c41063a2134ba2c5f9a5d401856c7e93865ec290f16e7bdcc57e305b0"
     },
     {
      "path": "meshes/base_link.dae",
@@ -12289,7 +12289,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-hc10dt_b10.png",
-   "size": 2069293
+   "size": 2069423
   },
   {
    "brand": "yaskawa",
@@ -12334,8 +12334,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1811,
-     "sha256": "f1d578773a22fb723c4011597212c00574af0313acd3f37717b7977a6e122e57"
+     "size": 1941,
+     "sha256": "09cb8c1c41063a2134ba2c5f9a5d401856c7e93865ec290f16e7bdcc57e305b0"
     },
     {
      "path": "meshes/base_link.dae",
@@ -12384,7 +12384,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-hc10dtp_b00.png",
-   "size": 2049098
+   "size": 2049228
   },
   {
    "brand": "yaskawa",
@@ -12429,8 +12429,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1811,
-     "sha256": "93f20cc7465fa8a948192b898d7730433c271517206f5e93b97e32d7512542ca"
+     "size": 1941,
+     "sha256": "94bcfd61fcccaef918b1742e14ed67516e9298744147e2177774a06fc8438c3b"
     },
     {
      "path": "meshes/base_link.dae",
@@ -12479,7 +12479,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-hc20dt.png",
-   "size": 2869927
+   "size": 2870057
   },
   {
    "brand": "yaskawa",
@@ -12524,8 +12524,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1811,
-     "sha256": "93f20cc7465fa8a948192b898d7730433c271517206f5e93b97e32d7512542ca"
+     "size": 1941,
+     "sha256": "94bcfd61fcccaef918b1742e14ed67516e9298744147e2177774a06fc8438c3b"
     },
     {
      "path": "meshes/base_link.dae",
@@ -12574,7 +12574,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-hc20dtp.png",
-   "size": 2817889
+   "size": 2818019
   },
   {
    "brand": "yaskawa",
@@ -12619,8 +12619,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1811,
-     "sha256": "93f20cc7465fa8a948192b898d7730433c271517206f5e93b97e32d7512542ca"
+     "size": 1941,
+     "sha256": "94bcfd61fcccaef918b1742e14ed67516e9298744147e2177774a06fc8438c3b"
     },
     {
      "path": "meshes/base_link.dae",
@@ -12669,7 +12669,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-hc30pl.png",
-   "size": 2817993
+   "size": 2818123
   },
   {
    "brand": "yaskawa",
@@ -12714,8 +12714,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1831,
-     "sha256": "b42bee17ae0264b528345c89e2794492d90d540ec9a1d7daeaadc1cffd9b2cbb"
+     "size": 1961,
+     "sha256": "eb8a8ef359cffa7996fcd72799ce6c9838277494bd81f55ad6d658eea66e2c8e"
     },
     {
      "path": "meshes/base_link.stl",
@@ -12764,7 +12764,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-ma2010.png",
-   "size": 1316485
+   "size": 1316615
   },
   {
    "brand": "yaskawa",
@@ -12809,8 +12809,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1830,
-     "sha256": "17430a2b2ba42f03201ab2eda2d39c11f9e6278c1c7c565c7a0ac00ae396223b"
+     "size": 1960,
+     "sha256": "d81ec4432ffc56e898b27edafe4533782d4d2b0b0aab572ad70418613e46ef28"
     },
     {
      "path": "meshes/base_link.stl",
@@ -12859,7 +12859,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-mh110.png",
-   "size": 2760194
+   "size": 2760324
   },
   {
    "brand": "yaskawa",
@@ -12904,8 +12904,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 10635,
-     "sha256": "46cc59e4f11f05b21b563457dfa68741adb34b848c5b4b5675d602a9e5375ff4"
+     "size": 10765,
+     "sha256": "16fedc0d1f380b3283705da7f497af8a21a388aa57edbba0611c23eaa12347b4"
     },
     {
      "path": "meshes/base_link.stl",
@@ -12954,7 +12954,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-mh12.png",
-   "size": 4226176
+   "size": 4226306
   },
   {
    "brand": "yaskawa",
@@ -12999,8 +12999,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1854,
-     "sha256": "1779dd471a6d7eecabcd899a26802102ad396f0ebd9159398ab34d21b0d13d45"
+     "size": 1984,
+     "sha256": "9dc04b8329bfd9a1fa5965cf1bca8d60cd031afa81bd1850175fe2415d4962e3"
     },
     {
      "path": "meshes/base_link.stl",
@@ -13049,7 +13049,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-mh5.png",
-   "size": 1793478
+   "size": 1793608
   },
   {
    "brand": "yaskawa",
@@ -13094,8 +13094,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1811,
-     "sha256": "06f94acc7ef054c9cd2e55c19338fce017fa3e2c80403e1348d03f62369a44cf"
+     "size": 1941,
+     "sha256": "398f476d161592286c55c3db282eecc10ada382c483de3dc04b97e6d269bee04"
     },
     {
      "path": "meshes/base_link.stl",
@@ -13144,7 +13144,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-mh50.png",
-   "size": 2847379
+   "size": 2847509
   },
   {
    "brand": "yaskawa",
@@ -13189,8 +13189,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1854,
-     "sha256": "1779dd471a6d7eecabcd899a26802102ad396f0ebd9159398ab34d21b0d13d45"
+     "size": 1984,
+     "sha256": "9dc04b8329bfd9a1fa5965cf1bca8d60cd031afa81bd1850175fe2415d4962e3"
     },
     {
      "path": "meshes/base_link.stl",
@@ -13239,7 +13239,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-mh5l.png",
-   "size": 2498027
+   "size": 2498157
   },
   {
    "brand": "yaskawa",
@@ -13284,8 +13284,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1819,
-     "sha256": "70a515cfb6e3e7d4679157ff36a055c87f65e92dac82b62ed931f8dfd8f00cda"
+     "size": 1949,
+     "sha256": "3d42e77cf19e8929c06b51e011de831e831808e8d87dba847790f37bb4f1d860"
     },
     {
      "path": "meshes/base_link.stl",
@@ -13334,7 +13334,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-motomini.png",
-   "size": 952900
+   "size": 953030
   },
   {
    "brand": "yaskawa",
@@ -13379,8 +13379,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1817,
-     "sha256": "b4d01713b1fd312ae91340c085e6dbfa308374c5d2a459d4c972171d0d0b00b0"
+     "size": 1947,
+     "sha256": "a8e3fcc882fe9b60557feb9f7a4949d4e547eb28a52df15c541ecb967e8ee5e1"
     },
     {
      "path": "meshes/base_link.dae",
@@ -13429,7 +13429,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-mpx1950.png",
-   "size": 2583363
+   "size": 2583493
   },
   {
    "brand": "yaskawa",
@@ -13474,8 +13474,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1826,
-     "sha256": "2d95ef260f3472da6bb95fd3823215938fb807bfe73b57c03e47bc0f0b985266"
+     "size": 1956,
+     "sha256": "5452af132373954a3b1e0c6a5381fc7ff949186df84bec0f4d9ace83b4cd19ec"
     },
     {
      "path": "meshes/base_link.stl",
@@ -13524,7 +13524,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-ms210.png",
-   "size": 2637678
+   "size": 2637808
   },
   {
    "brand": "yaskawa",
@@ -13569,8 +13569,8 @@
    "files": [
     {
      "path": "LICENSE",
-     "size": 1813,
-     "sha256": "c1ddfac00b6ababde0d222919237f302729644b188fc6a2cb7b8a54a3ff0ba88"
+     "size": 1943,
+     "sha256": "65c2491a0e7cea7bd63d381928f7d7d331ca746433b526889918a8962ad7e859"
     },
     {
      "path": "meshes/base_link.dae",
@@ -13619,7 +13619,7 @@
     }
    ],
    "thumbnail": "thumbnails/yaskawa-up50n_35.png",
-   "size": 422826
+   "size": 422956
   }
  ]
 }

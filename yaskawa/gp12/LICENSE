@@ -2,6 +2,7 @@ Copyright (c) Yaskawa and the authors of motoman_gp12_support: Eric Marcil, G.A.
 Source: https://github.com/Yaskawa-Global/motoman_ros2_support_packages (commit a77f186048bd3c35fc3bb5142f9d9270dbebe69f)
 
 The upstream repository has no LICENSE file; motoman_gp12_support/package.xml declares BSD-3-Clause.
+The copyright line above and the license text below were added by robot-urdf-collection; they are not a notice issued by Yaskawa.
 
 BSD 3-Clause License
 

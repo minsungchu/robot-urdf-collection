@@ -2,6 +2,7 @@ Copyright (c) Yaskawa and the authors of motoman_mh12_support: Jon Meyer, Eric M
 Source: https://github.com/Yaskawa-Global/motoman_ros2_support_packages (commit a77f186048bd3c35fc3bb5142f9d9270dbebe69f)
 
 The upstream repository has no LICENSE file; motoman_mh12_support/package.xml declares Apache-2.0.
+The copyright line above and the license text below were added by robot-urdf-collection; they are not a notice issued by Yaskawa.
 
 Apache License
 Version 2.0, January 2004
